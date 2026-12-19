@@ -1,0 +1,78 @@
+{
+  "protocole": "pilote B, E016",
+  "regle_comptage": "Règle G15-04 : un mot = un segment séparé par des espaces contenant au moins une lettre ou un chiffre.\nApostrophes, traits d'union et décimales internes ne divisent pas le segment ; un signe seul n'est pas un mot.",
+  "fichiers": {
+    "B1_C0.txt": {
+      "sha256": "84f86f0ef950b15c7a2c63245a9917ce24575dbdfcf0f7789be2d63feae0726e",
+      "mots": 363,
+      "caracteres": 2337
+    },
+    "B1_C1.txt": {
+      "sha256": "a1abba172b0f6ded0a171b52985db869db96ea6a46b2e98d8cf624439cf5c9af",
+      "mots": 873,
+      "caracteres": 5483
+    },
+    "B2_C0.txt": {
+      "sha256": "e2726bedd30da8459e0336e2a0b483a4ecad8ab39500445fcbfcd8acda5df2e0",
+      "mots": 325,
+      "caracteres": 2131
+    },
+    "B2_C1.txt": {
+      "sha256": "c97929a24bdc85fc9c2c6689432f74991c34321ea59be048362bee2765f153e9",
+      "mots": 835,
+      "caracteres": 5277
+    },
+    "B3_C0.txt": {
+      "sha256": "3b513641c263e15e9ae84170d1c29ecb500ef7b7548f5d1cee39823305502e21",
+      "mots": 240,
+      "caracteres": 1569
+    },
+    "B3_C1.txt": {
+      "sha256": "eb609ed377eb56bba9ba97f1181659540b74651071378c47b03ccaca5d0f964b",
+      "mots": 750,
+      "caracteres": 4715
+    },
+    "B4_C0.txt": {
+      "sha256": "18c3eee820cfcd1c691259e090b53f933b9a72e2b9cce31a8f2cc454c161967a",
+      "mots": 249,
+      "caracteres": 1569
+    },
+    "B4_C1.txt": {
+      "sha256": "348e7b16e835d720e9c4c5c647bbcaf34e904857ec219d31db6182d5b9291050",
+      "mots": 759,
+      "caracteres": 4715
+    },
+    "B5_C0.txt": {
+      "sha256": "3b4e9567921a021f8f631fb178ae09a2db4386ce735f9bf71cc3077f3f33a0ad",
+      "mots": 259,
+      "caracteres": 1751
+    },
+    "B5_C1.txt": {
+      "sha256": "06c23cf53fce1cc9fd6603f64d09a70316706f99ee48f22d20b323f3d8f56583",
+      "mots": 769,
+      "caracteres": 4897
+    },
+    "B6_C0.txt": {
+      "sha256": "b7ce397e7de770e7694ed3c7aea7d5451b24958f730bb6409f1e9bd555850405",
+      "mots": 202,
+      "caracteres": 1263
+    },
+    "B6_C1.txt": {
+      "sha256": "5a8552a4514bb494f538b0676bc869c082741668b884d5505e564c19ece61c2b",
+      "mots": 712,
+      "caracteres": 4409
+    },
+    "sources/noyau.txt": {
+      "sha256": "f7894ddb7b3766a0bf00e4d64af5f6a374528bceedf073d84213a5c522d2b988"
+    },
+    "sources/mandat_commun.txt": {
+      "sha256": "dc83230ade462efa11be022b29247bf190c4679f07d10cbdfc5b42d213e5ea3d"
+    },
+    "sources/mandat_commun_B4.txt": {
+      "sha256": "519a0c7be7e1686c5250cfba499d4ebd6c19f4adfb41e93a250d01978788d5b7"
+    },
+    "sources/B6_attendu.txt": {
+      "sha256": "f6e8e3dc179fcbffe8278d5c838999df20868955b4777bde3480fd67743a5e09"
+    }
+  }
+}

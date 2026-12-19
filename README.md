@@ -1,1 +1,57 @@
-# ecriture-auteur-fr
+# Écriture d'auteur en français
+
+Skill pour agents d'IA compatibles avec le format SKILL.md (Claude et outils équivalents), consacré à l'écriture en français : textes scientifiques, littéraires, philosophiques, pédagogiques et oraux. Il aide à rédiger, réviser, diagnostiquer et traduire vers le français, en construisant la pensée et en préservant la voix de l'auteur et l'exactitude.
+
+Version 0.4.0. Fonctionnelle, non encore évaluée par une étude contrôlée ; elle progresse par l'usage et les retours. Les deux suites de tests mécaniques comptent 36 et 13 tests réussis lors de la recette de l'export ; elles ne démontrent pas la qualité rédactionnelle.
+
+## Ce qui le distingue
+
+- **La pensée avant la phrase.** Quatre questions avant d'écrire, quatre niveaux de profondeur, signes de pensée creuse ; exemples à faits constants où seule l'organisation de la pensée change.
+- **Des fiches par dimension**, chacune avec exemple réussi, version aplatie, contre-exemple et test humain : construction, mouvements, affect, voix, implicite, rythme, rhétorique, lexique et incarnation, situation d'énonciation, diversité.
+- **Fonction avant forme.** Antithèses, séries, reprises, questions : jugées à ce qu'elles font, pas à leur présence. Aucune liste de mots interdits comme critère de qualité.
+- **Comparaison à l'écriture humaine.** Textes de référence antérieurs à 2022, du même genre, plutôt que listes de « marques de l'IA ».
+- **Littératures française et arabe comme sources.** Procédés de la tradition française et de la بلاغة arabe, avec leurs pistes en français, sans calque.
+- **Intégrité et retenue.** Rien d'inventé, aucune modalité renforcée, aucune correction sans raison nommable ; aucune faute introduite, aucune visée anti-détecteur.
+- **Trois couches.** Noyau public, conventions institutionnelles configurables, couche auteur privée hors dépôt.
+
+## Installation
+
+Copier le dossier dans le répertoire de skills de l'agent (par exemple `~/.claude/skills/ecriture-auteur-fr/`). Le skill se charge quand une tâche d'écriture en français le justifie ; `SKILL.md` indique quels fichiers lire selon le mandat.
+
+## Contenu
+
+Voir `docs/architecture.md`. En bref : `SKILL.md`, `references/` (noyau, modules, fiches, répertoire lexical, apports arabes), `conventions/`, `scripts/`, `evals/`, `docs/`.
+
+## Scripts (facultatifs)
+
+Python 3.10 ou plus, bibliothèque standard ; `pip install wordfreq` active les mesures de surprise lexicale.
+
+```
+# diagnostic descriptif d'un texte en prose française
+python3 scripts/audit_fr.py brouillon.txt [--discours oral] [--type-texte poesie]
+
+# contrôle de règles configurables (institution, revue, couche auteur)
+python3 scripts/conventions.py brouillon.txt --conventions conventions/exemple-laboratoire-fictif.json
+
+# profil d'un corpus humain de référence (manifeste de provenance obligatoire)
+python3 scripts/profil_reference.py --genre essai --sources manifeste.json --sortie prive/profil.json textes/*.txt
+python3 scripts/audit_fr.py brouillon.txt --profil prive/profil.json --genre essai
+
+# tests
+python3 -m unittest discover tests
+cd evals/pilote-b && python3 -m unittest discover tests
+```
+
+Les mesures sont des indices pour la lecture, jamais un verdict ni un score d'origine.
+
+## Couche auteur
+
+Les préférences d'une personne (règles de son encadrement, mots qu'elle aime ou refuse, seuils propres) se déclarent dans un fichier au format de `conventions/schema.md` avec `"portee": "auteur"`, conservé hors du dépôt (`prive/` est ignoré par git), et ne se chargent qu'à sa demande.
+
+## Contribuer
+
+Voir `CONTRIBUTING.md` et `ROADMAP.md`.
+
+## Licence
+
+Le code et la documentation originale du projet sont distribués sous [licence MIT](LICENSE). Cette licence ne modifie pas les droits des œuvres, citations et ressources de tiers mentionnées ou reproduites à titre d'exemple. Les éditions et corpus de consultation gardent leurs propres conditions d'utilisation ; aucune autorisation de redistribution de ces corpus n'est accordée par le présent dépôt.

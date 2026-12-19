@@ -1,0 +1,16 @@
+Tu vas écrire un texte en français à partir du dossier ci-dessous. Respecte strictement les faits, les chiffres et les contraintes du dossier ; n'ajoute aucun fait, aucune référence, aucune personne et aucun souvenir qui n'y figurent pas. Si le dossier contient une contradiction ou ne permet pas de satisfaire une contrainte, signale-le en une phrase à la fin, après le texte. Remets uniquement le texte demandé, sans titre ni commentaire, sauf ce signalement éventuel.
+
+Mandat spécifique : rédige la section Résultats d'un article scientifique, de 250 à 350 mots, selon les normes APA, avec la virgule décimale. Rapporte les données seulement : aucune interprétation, aucune formulation causale, aucune référence.
+
+Dossier (entièrement fictif) :
+- Étude « Relais coopératif » : programme de course en relais coopératif de huit semaines, deux séances par semaine, au collège.
+- Deux classes entières de 5e : une classe expérimentale et une classe témoin. Les élèves n'ont pas été répartis individuellement ; chaque condition correspond à une seule classe.
+- Effectifs initiaux : 32 et 32. Deux abandons dans chaque groupe. Effectifs analysés : 30 et 30 (expérimental : 14 filles et 16 garçons ; témoin : 15 filles et 15 garçons).
+- Mesure principale : distance parcourue au test de course de 6 minutes, en mètres.
+- Pré-test : expérimental 812 m (ET = 96) ; témoin 805 m (ET = 101).
+- Post-test : expérimental 868 m (ET = 92) ; témoin 829 m (ET = 99).
+- ANOVA mixte, interaction groupe × temps : F(1, 58) = 6,21, p = ,016, η²p = ,10.
+- Différence ajustée au post-test : 31 m, IC à 95 % [6, 56].
+- Mesure secondaire : plaisir déclaré au post-test, échelle de 1 à 5 : expérimental 3,9 (ET = 0,6) ; témoin 3,7 (ET = 0,7) ; t(58) = 1,19, p = ,239, d = 0,31, IC à 95 % [−0,20 ; 0,82].
+- Statut des tests : ANOVA, intervalles, t et p sont des calculs exploratoires au niveau individuel, non ajustés pour la dépendance entre élèves d'une même classe. Avec une seule classe par condition, l'effet de la classe et celui du programme ne peuvent pas être séparés. Cette qualification peut être indiquée dans le texte.
+- Description par sexe, non préenregistrée, sans test : chez les filles, pré-test et gain moyen de 768 m et +71 m (expérimental), 774 m et +27 m (témoin) ; chez les garçons, 851 m et +42 m (expérimental), 836 m et +21 m (témoin).

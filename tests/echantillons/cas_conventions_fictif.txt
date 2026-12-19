@@ -1,0 +1,9 @@
+Cette étude fictive examine l'effet d'un programme de course sur l'endurance de collégiens imaginaires, suivis pendant huit semaines par une équipe d'enseignants également imaginaires.
+
+Les élèves du groupe expérimental ont suivi le programme APE deux fois par semaine, tandis que le groupe témoin a poursuivi les séances habituelles d'éducation physique et sportive (EPS).
+
+Une ANOVA à mesures répétées indique une interaction groupe par temps, F(1, 58) = 7,42, p = ,008, η²p = ,11. Le test de comparaison des moyennes donne t(58) = 2,71, p = ,009.
+
+12 % des élèves ont abandonné avant la fin. L'effet de l'intervention apparaît plus net chez les filles, avec un gain moyen de 3.4 minutes — ce résultat reste à confirmer sur un échantillon plus large.
+
+Il convient de noter que ces données sont entièrement inventées pour éprouver un outil de contrôle et ne décrivent aucune étude réelle, aucune école et aucun enseignant existant dans une quelconque région.

@@ -1,0 +1,14 @@
+Tu vas écrire un texte en français à partir du dossier ci-dessous. Respecte strictement les faits, les chiffres et les contraintes du dossier ; n'ajoute aucun fait, aucune référence, aucune personne et aucun souvenir qui n'y figurent pas. Si le dossier contient une contradiction ou ne permet pas de satisfaire une contrainte, signale-le en une phrase à la fin, après le texte. Remets uniquement le texte demandé, sans titre ni commentaire, sauf ce signalement éventuel.
+
+Mandat spécifique : écris le texte d'une intervention orale d'environ trois minutes, de 380 à 450 mots, destinée à être prononcée.
+
+Dossier (entièrement fictif) :
+- Cadre : colloque régional « Journées de l'EPS au collège », 2e édition, organisé par l'association « Courir ensemble ». La séance est modérée par Mme Kadiri.
+- L'orateur, sans nom, présente une étude.
+- Ouverture rituelle : remercier le comité d'organisation et la modératrice.
+- Question de l'étude : un programme de course en relais coopératif de huit semaines s'accompagne-t-il d'un gain d'endurance chez des élèves de 5e ?
+- Dispositif : deux classes entières, une expérimentale et une témoin ; 30 élèves analysés par classe ; test de course de 6 minutes avant et après.
+- Résultat principal : la classe expérimentale a gagné davantage de distance que la classe témoin ; différence ajustée de 31 m, IC à 95 % [6, 56].
+- Mesure secondaire : plaisir déclaré légèrement plus élevé dans la classe expérimentale, différence non statistiquement significative.
+- Limite à dire : une seule classe par condition, donc l'effet de la classe et celui du programme ne peuvent pas être séparés ; les calculs sont exploratoires.
+- Clôture : remercier les élèves et les deux enseignants des classes (sans nom), puis le public.

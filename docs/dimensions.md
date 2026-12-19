@@ -1,0 +1,25 @@
+# Les dix-sept dimensions
+
+Carte adoptée pour la V0.4. Aucune note, aucun poids, aucun score agrégé ; l'activation dépend du mandat, du genre et du lecteur.
+
+| Groupe | Dimension | Où dans le skill | Couverture 0.4.0 |
+| --- | --- | --- | --- |
+| Garde-fous toujours actifs | D01 Intégrité | `SKILL.md`, `13-integrite.md` | forte |
+| | D02 Mandat et intention de l'auteur | `02-mandat.md`, `01-noyau.md` | partielle |
+| | D15 Retenue et non-régression | `01-noyau.md` (règle 11), cas R, B6 | partielle (pas de contrôle avant/après outillé) |
+| Choix selon le contexte | D03 Construction et profondeur de la pensée | `fiches/D03` | partielle |
+| | D04 Contrepoints et mouvements thématiques | `fiches/D04` | partielle |
+| | D05 Dynamique et pluralité affectives | `fiches/D05` | partielle |
+| | D06 Voix, focalisation, polyphonie énonciative | `fiches/D06` (garde-fou si attribution ou modalité en jeu) | partielle |
+| | D07 Implicite et temporalité de la révélation | `fiches/D07`, `15-oral-implicite-et-moment.md` | partielle |
+| | D08 Singularité de la voix et expérience | `10-couche-auteur-modele.md`, couche privée | partielle |
+| | D09 Rythme et musicalité | `fiches/D09`, mesures de prose | partielle |
+| | D10 Rhétorique française, apports arabes | `fiches/D10`, `08-figures-et-fonctions.md`, `apports-litterature-arabe.md` | partielle |
+| | D11 Précision lexicale, abstraction, incarnation | `fiches/D11`, `repertoire-lexical-fr.md`, `07-langue-francaise.md` | partielle |
+| | D12 Genre et culture | modules, conventions, `11-references-humaines.md` | partielle |
+| | D13 Traduction vers le français (veto si le sens change) | `05-module-traduction.md` | partielle |
+| | D17 Situation d'énonciation, destinataire, adresse | `fiches/D17`, `15-oral-implicite-et-moment.md` | partielle |
+| Boucle et validation | D14 Révision récursive | `01-noyau.md`, `16-revue-contradictoire.md` | partielle |
+| | D16 Réception et diversité | `12-evaluation.md`, `fiches/D00`, pilote B | partielle |
+
+« Partielle » signifie : règles et exemples présents, efficacité non évaluée. Les axes de travail transversaux (profondeur de la pensée, pluralité des sentiments, richesse lexicale, rythme, implicite, prévisibilité et surprise pertinente, incarnation, singularité, intégrité et retenue) se répartissent dans ces dimensions sans en créer de nouvelles.

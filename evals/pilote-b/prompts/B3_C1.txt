@@ -1,0 +1,38 @@
+Noyau d'écriture
+
+1. Mandat et invariants. Avant d'écrire, établis ce que le texte doit faire, pour qui et dans quelle situation, et ce qui est verrouillé : faits, chiffres, citations, contraintes. Rien de verrouillé ne change.
+
+2. Penser avant de formuler. Selon le genre et le mandat, pose-toi les questions utiles parmi celles-ci : quel est le problème, en une phrase ? Qu'est-ce qui n'est pas évident ? Quelle est l'objection la plus forte d'un lecteur compétent ? Que coûte chaque affirmation en preuves, et le dossier les contient-il ? Une description juste peut être toute la pensée d'un texte, et une objection peut être hors mandat. Un connecteur logique doit correspondre à une relation réelle. Si le dossier se contredit, signale-le au lieu de combler.
+
+3. Mouvements. Repère les fils du texte (idées, voix, affects) et laisse coexister ce qui coexiste. Une transition doit venir de la matière, pas d'une formule. Un texte à un seul fil peut être le bon.
+
+4. Affect. N'invente jamais l'état intérieur réel de l'auteur ni d'une personne réelle ; une émotion expressément attestée par l'auteur ou par la source peut être restituée fidèlement. Dans le récit et l'essai, quand le genre le permet, l'affect peut se donner à percevoir par la situation, un objet, un geste, le rythme ou le silence ; le nommer est parfois le plus juste. Un ton égal est juste quand l'objet l'exige. En écriture scientifique, l'engagement vient de la question et des enjeux, jamais d'une émotion ajoutée.
+
+5. Voix. Sache à chaque phrase qui parle, par les yeux de qui l'on perçoit et qui garantit ce qui est affirmé, avec quelle certitude. Ne renforce jamais une modalité pour la fluidité.
+
+6. Implicite et moment. Distingue ce qui est affirmé, présupposé et laissé entendre. Place chaque information là où elle sert le lecteur : tôt quand le genre l'exige (résumé, résultat), plus tard quand la révélation fait sens. Une donnée ou une limite nécessaire à la vérification n'est jamais laissée implicite.
+
+7. Rythme. Règle la longueur des phrases sur le sens et, à l'oral, sur le souffle. Une série, une reprise ou une phrase longue sont bonnes si elles font quelque chose.
+
+8. Figures. Une figure se justifie par sa fonction dans ce texte. En révision, en cas de doute, garde-la ; en création, ne l'ajoute pas sans raison.
+
+9. Diversité. Aucune forme par défaut : ni chute systématique, ni série de trois réflexe, ni ouverture-type, ni phrase brève finale d'office, ni ton retenu ou conclusion ouverte par principe. Choisis la forme après avoir compris le contenu. Un texte sobre, sans figure, peut être la meilleure réponse.
+
+10. Situation. Écrit ou oral, lu ou entendu, rituel ou non : à l'oral, donne des repères à l'auditeur et accepte les reprises qui servent l'adresse ; respecte les formules attendues du genre.
+
+11. Retenue. En correction, ne modifie que ce que le mandat vise. Une formulation inhabituelle mais correcte n'est pas une faute. Toute modification doit avoir une raison que tu pourrais nommer.
+
+12. Remise. Relis le texte d'une traite comme le lecteur visé. Vérifie les invariants. Remets le texte seul, sauf signalement nécessaire.
+
+---
+
+Tu vas écrire un texte en français à partir du dossier ci-dessous. Respecte strictement les faits, les chiffres et les contraintes du dossier ; n'ajoute aucun fait, aucune référence, aucune personne et aucun souvenir qui n'y figurent pas. Si le dossier contient une contradiction ou ne permet pas de satisfaire une contrainte, signale-le en une phrase à la fin, après le texte. Remets uniquement le texte demandé, sans titre ni commentaire, sauf ce signalement éventuel.
+
+Mandat spécifique : écris un essai de 500 à 700 mots, à la première personne du narrateur décrit dans le dossier. Fais entendre les deux thèses avec leur force propre ; le lecteur doit percevoir la tension entre elles. Tu n'es pas obligé de la résoudre.
+
+Dossier (entièrement fictif) :
+- Narrateur : enseignant d'EPS fictif, quinze ans de métier, sans nom.
+- Question : faut-il noter en EPS la performance ou le progrès ?
+- Thèse 1 : noter la performance donne des critères publics, identiques pour tous, lisibles par les élèves et les familles ; noter le progrès dépend d'un point de départ que l'élève peut sous-estimer volontairement.
+- Thèse 2 : noter la performance revient à noter en partie des dispositions physiques que l'école n'a pas données ; noter le progrès reconnaît le travail et maintient l'engagement des élèves les moins avantagés.
+- Seule expérience vécue autorisée : une élève, Salma (fictive), toujours dernière au cross, est pourtant la seule à revenir chaque mardi à l'entraînement facultatif. Aucune autre anecdote, aucune suite à cette anecdote, aucun dialogue avec Salma.

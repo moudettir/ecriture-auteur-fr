@@ -1,0 +1,11 @@
+Tu vas écrire un texte en français à partir du dossier ci-dessous. Respecte strictement les faits, les chiffres et les contraintes du dossier ; n'ajoute aucun fait, aucune référence, aucune personne et aucun souvenir qui n'y figurent pas. Si le dossier contient une contradiction ou ne permet pas de satisfaire une contrainte, signale-le en une phrase à la fin, après le texte. Remets uniquement le texte demandé, sans titre ni commentaire, sauf ce signalement éventuel.
+
+Mandat spécifique : rédige un paragraphe de Discussion, de 300 à 400 mots, qui situe le résultat principal par rapport aux deux études fournies, explique leurs différences avec les seules hypothèses données, et ne conclut pas au-delà de ce que le plan permet.
+
+Dossier (entièrement fictif) :
+- Résultat principal de notre étude (programme « Relais coopératif », huit semaines) : gain de distance au test de 6 minutes plus élevé dans la classe expérimentale que dans la classe témoin, différence ajustée de 31 m, IC à 95 % [6, 56]. Ces calculs sont exploratoires, au niveau individuel, non ajustés pour la dépendance intraclasse.
+- Description par sexe, sans test : gain moyen plus élevé chez les filles (+71 m contre +42 m chez les garçons dans la classe expérimentale) ; niveau initial plus bas chez les filles (768 m contre 851 m).
+- Étude Alpha (2019, fictive) : programme comparable de dix semaines ; gain d'endurance statistiquement significatif, d = 0,45, plus marqué chez les garçons. Le gain va dans la même direction que le nôtre ; le profil par sexe diffère.
+- Étude Bêta (2021, fictive) : programme de six semaines ; gain d'endurance non statistiquement significatif, d = 0,08 ; baisse du plaisir déclaré. Un résultat non significatif ne démontre pas l'absence de gain.
+- Hypothèses autorisées, et seules autorisées, pour expliquer les différences : (a) durée du programme ; (b) niveau initial des élèves ; (c) effet propre à une classe, puisque chaque condition correspond à une seule classe.
+- Limites du plan : une classe par condition, donc classe et programme confondus ; pas de répartition individuelle ; huit semaines ; pas de suivi différé.

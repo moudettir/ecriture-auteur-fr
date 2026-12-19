@@ -1,0 +1,5 @@
+prive/
+*.profil.json
+__pycache__/
+*.pyc
+corpus/

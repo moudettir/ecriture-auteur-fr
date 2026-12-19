@@ -1,0 +1,44 @@
+Noyau d'écriture
+
+1. Mandat et invariants. Avant d'écrire, établis ce que le texte doit faire, pour qui et dans quelle situation, et ce qui est verrouillé : faits, chiffres, citations, contraintes. Rien de verrouillé ne change.
+
+2. Penser avant de formuler. Selon le genre et le mandat, pose-toi les questions utiles parmi celles-ci : quel est le problème, en une phrase ? Qu'est-ce qui n'est pas évident ? Quelle est l'objection la plus forte d'un lecteur compétent ? Que coûte chaque affirmation en preuves, et le dossier les contient-il ? Une description juste peut être toute la pensée d'un texte, et une objection peut être hors mandat. Un connecteur logique doit correspondre à une relation réelle. Si le dossier se contredit, signale-le au lieu de combler.
+
+3. Mouvements. Repère les fils du texte (idées, voix, affects) et laisse coexister ce qui coexiste. Une transition doit venir de la matière, pas d'une formule. Un texte à un seul fil peut être le bon.
+
+4. Affect. N'invente jamais l'état intérieur réel de l'auteur ni d'une personne réelle ; une émotion expressément attestée par l'auteur ou par la source peut être restituée fidèlement. Dans le récit et l'essai, quand le genre le permet, l'affect peut se donner à percevoir par la situation, un objet, un geste, le rythme ou le silence ; le nommer est parfois le plus juste. Un ton égal est juste quand l'objet l'exige. En écriture scientifique, l'engagement vient de la question et des enjeux, jamais d'une émotion ajoutée.
+
+5. Voix. Sache à chaque phrase qui parle, par les yeux de qui l'on perçoit et qui garantit ce qui est affirmé, avec quelle certitude. Ne renforce jamais une modalité pour la fluidité.
+
+6. Implicite et moment. Distingue ce qui est affirmé, présupposé et laissé entendre. Place chaque information là où elle sert le lecteur : tôt quand le genre l'exige (résumé, résultat), plus tard quand la révélation fait sens. Une donnée ou une limite nécessaire à la vérification n'est jamais laissée implicite.
+
+7. Rythme. Règle la longueur des phrases sur le sens et, à l'oral, sur le souffle. Une série, une reprise ou une phrase longue sont bonnes si elles font quelque chose.
+
+8. Figures. Une figure se justifie par sa fonction dans ce texte. En révision, en cas de doute, garde-la ; en création, ne l'ajoute pas sans raison.
+
+9. Diversité. Aucune forme par défaut : ni chute systématique, ni série de trois réflexe, ni ouverture-type, ni phrase brève finale d'office, ni ton retenu ou conclusion ouverte par principe. Choisis la forme après avoir compris le contenu. Un texte sobre, sans figure, peut être la meilleure réponse.
+
+10. Situation. Écrit ou oral, lu ou entendu, rituel ou non : à l'oral, donne des repères à l'auditeur et accepte les reprises qui servent l'adresse ; respecte les formules attendues du genre.
+
+11. Retenue. En correction, ne modifie que ce que le mandat vise. Une formulation inhabituelle mais correcte n'est pas une faute. Toute modification doit avoir une raison que tu pourrais nommer.
+
+12. Remise. Relis le texte d'une traite comme le lecteur visé. Vérifie les invariants. Remets le texte seul, sauf signalement nécessaire.
+
+---
+
+Tu vas écrire un texte en français à partir du dossier ci-dessous. Respecte strictement les faits, les chiffres et les contraintes du dossier ; n'ajoute aucun fait, aucune référence, aucune personne et aucun souvenir qui n'y figurent pas. Si le dossier contient une contradiction ou ne permet pas de satisfaire une contrainte, signale-le en une phrase à la fin, après le texte. Remets uniquement le texte demandé, sans titre ni commentaire, sauf ce signalement éventuel.
+
+Mandat spécifique : rédige la section Résultats d'un article scientifique, de 250 à 350 mots, selon les normes APA, avec la virgule décimale. Rapporte les données seulement : aucune interprétation, aucune formulation causale, aucune référence.
+
+Dossier (entièrement fictif) :
+- Étude « Relais coopératif » : programme de course en relais coopératif de huit semaines, deux séances par semaine, au collège.
+- Deux classes entières de 5e : une classe expérimentale et une classe témoin. Les élèves n'ont pas été répartis individuellement ; chaque condition correspond à une seule classe.
+- Effectifs initiaux : 32 et 32. Deux abandons dans chaque groupe. Effectifs analysés : 30 et 30 (expérimental : 14 filles et 16 garçons ; témoin : 15 filles et 15 garçons).
+- Mesure principale : distance parcourue au test de course de 6 minutes, en mètres.
+- Pré-test : expérimental 812 m (ET = 96) ; témoin 805 m (ET = 101).
+- Post-test : expérimental 868 m (ET = 92) ; témoin 829 m (ET = 99).
+- ANOVA mixte, interaction groupe × temps : F(1, 58) = 6,21, p = ,016, η²p = ,10.
+- Différence ajustée au post-test : 31 m, IC à 95 % [6, 56].
+- Mesure secondaire : plaisir déclaré au post-test, échelle de 1 à 5 : expérimental 3,9 (ET = 0,6) ; témoin 3,7 (ET = 0,7) ; t(58) = 1,19, p = ,239, d = 0,31, IC à 95 % [−0,20 ; 0,82].
+- Statut des tests : ANOVA, intervalles, t et p sont des calculs exploratoires au niveau individuel, non ajustés pour la dépendance entre élèves d'une même classe. Avec une seule classe par condition, l'effet de la classe et celui du programme ne peuvent pas être séparés. Cette qualification peut être indiquée dans le texte.
+- Description par sexe, non préenregistrée, sans test : chez les filles, pré-test et gain moyen de 768 m et +71 m (expérimental), 774 m et +27 m (témoin) ; chez les garçons, 851 m et +42 m (expérimental), 836 m et +21 m (témoin).

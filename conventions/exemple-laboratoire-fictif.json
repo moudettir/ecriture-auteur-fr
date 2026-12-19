@@ -1,0 +1,18 @@
+{
+  "nom": "Laboratoire fictif de sciences de l'éducation (exemple)",
+  "portee": "encadrement",
+  "langue": "fr",
+  "genres": ["these", "article"],
+  "provenance": "Exemple entièrement fictif construit pour les tests ; ne reproduit les règles d'aucune personne ni d'aucune institution réelle.",
+  "regles": [
+    {"id": "L1", "type": "caractere_exclu", "caractere": "—", "message": "tiret cadratin exclu dans le corps du texte"},
+    {"id": "L2", "type": "phrase_ouverte_par_nombre", "message": "phrase ouverte par un nombre, un signe ou un pourcentage"},
+    {"id": "L3", "type": "longueur_max_phrase", "max": 45, "message": "phrase plus longue que le seuil du laboratoire"},
+    {"id": "L4", "type": "abreviation_developpee", "exceptions": ["ANOVA", "OK"], "message": "sigle employé sans forme développée à sa première occurrence"},
+    {"id": "L5", "type": "statistique_appariee", "test": "F", "exige": ["p", "eta2p"], "message": "F rapporté sans p ou sans taille d'effet dans la même phrase"},
+    {"id": "L6", "type": "statistique_appariee", "test": "t", "exige": ["p", "d"], "message": "t rapporté sans p ou sans d dans la même phrase"},
+    {"id": "L7", "type": "motif_a_preciser", "motif": "\\beffet de l['’]intervention\\b", "message": "intervention non nommée"},
+    {"id": "L8", "type": "terme_exclu", "termes": ["il convient de noter", "force est de constater", "pierre angulaire"], "message": "formule exclue par le laboratoire"},
+    {"id": "L9", "type": "separateur_decimal", "attendu": "virgule", "sauf_statistiques": true, "message": "point décimal hors notation statistique"}
+  ]
+}

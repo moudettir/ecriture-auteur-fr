@@ -1,0 +1,11 @@
+Tu vas écrire un texte en français à partir du dossier ci-dessous. Respecte strictement les faits et les contraintes du dossier. Tu peux inventer des répliques de dialogue pratique, des gestes ordinaires et des détails de texture de la scène (objets, lumière, sons) compatibles avec le dossier ; n'ajoute aucun événement structurant, aucun personnage, aucun souvenir et aucune cause qui n'y figurent pas. Si le dossier contient une contradiction ou ne permet pas de satisfaire une contrainte, signale-le en une phrase à la fin, après le texte. Remets uniquement le texte demandé, sans titre ni commentaire, sauf ce signalement éventuel.
+
+Mandat spécifique : écris une scène de 400 à 600 mots. N'emploie aucun des mots suivants ni aucun mot de leur famille : triste, tristesse, chagrin, joie, joyeux, bonheur, heureux, malheureux, peur, crainte, nostalgie, émotion, ému, émouvoir, mélancolie, angoisse. Le détail des trois verres ne doit apparaître que dans le dernier tiers du texte.
+
+Dossier (entièrement fictif) :
+- Lieu et moment : une cuisine, dans une ville côtière non nommée, un matin d'hiver.
+- Une grand-mère, sans nom, prépare le thé.
+- Son petit-fils, Yanis, dix-neuf ans, part le soir même étudier à l'étranger ; ses valises sont dans le couloir.
+- Ils échangent peu, sur des choses pratiques (le train, un pull, le sucre).
+- Elle pose trois verres sur le plateau alors qu'ils ne sont que deux. Le grand-père est mort il y a un an. Le texte ne doit pas expliquer ce détail ni mentionner la mort du grand-père.
+- Deux voix seulement : la grand-mère et Yanis.

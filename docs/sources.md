@@ -1,0 +1,86 @@
+# Sources
+
+## Études
+
+- Agarwal, D., Naaman, M., & Vashistha, A. (2025). AI suggestions homogenize writing toward Western styles and diminish cultural nuances. CHI 2025. https://doi.org/10.1145/3706598.3713564
+- Casal, J. E., & Kessler, M. (2023). Can linguists distinguish between ChatGPT/AI and human writing? *Research Methods in Applied Linguistics*, 2(3), 100068. https://doi.org/10.1016/j.rmal.2023.100068
+- Chakrabarty, T., Laban, P., Agarwal, D., Muresan, S., & Wu, C.-S. (2024). Art or artifice? Large language models and the false promise of creativity. CHI 2024. https://arxiv.org/abs/2309.14556
+- Chakrabarty, T., Laban, P., & Wu, C.-S. (2025). Can AI writing be salvaged? CHI 2025. https://arxiv.org/abs/2409.14509
+- Doshi, A. R., & Hauser, O. P. (2024). *Science Advances*. https://doi.org/10.1126/sciadv.adn5290
+- Geng, M., & Trotta, R. (2025). Human-LLM coevolution: Evidence from academic writing. *Findings of ACL 2025*. https://aclanthology.org/2025.findings-acl.657/
+- Hamed, I., Alhafni, B., Habash, N., & Solorio, T. (2026). Benchmarking Arabic authorship attribution and style transfer with large language models. LREC 2026. https://aclanthology.org/2026.lrec-1.576/
+- Icard, B., et al. (2026). Measuring embedding sensitivity to authorial style in French. NLP4DH 2026. https://aclanthology.org/2026.nlp4dh-1.8/
+- Jaroslawicz, D., et al. (2025). How many instructions can LLMs follow at once? NeurIPS 2025. https://arxiv.org/abs/2507.11538
+- Kobak, D., et al. (2025). Delving into LLM-assisted writing in biomedical publications through excess vocabulary. *Science Advances*. https://doi.org/10.1126/sciadv.adt3813
+- Paech, S., Roush, A., Goldfeder, J., & Shwartz-Ziv, R. (2026). Antislop. ICLR 2026. https://arxiv.org/abs/2510.15061
+- Panickssery, A., Bowman, S. R., & Feng, S. (2024). LLM evaluators recognize and favor their own generations. NeurIPS 2024. https://arxiv.org/abs/2404.13076
+- Rallapalli, S., et al. (2026). Interpretable stylistic variation in human and LLM writing across genres, models, and decoding strategies. *Findings of EMNLP 2026*. https://aclanthology.org/2026.findings-emnlp.1375/
+- Reinhart, A., et al. (2025). Do LLMs write like humans? *PNAS*. https://doi.org/10.1073/pnas.2422455122
+- Russell, J., Karpinska, M., & Iyyer, M. (2025). People who frequently use ChatGPT for writing tasks are accurate and robust detectors of AI-generated text. ACL 2025. https://aclanthology.org/2025.acl-long.267/
+- Russell, J., et al. (2026). StoryScope: Investigating idiosyncrasies in AI fiction (prépublication). https://arxiv.org/abs/2604.03136
+- Sourati, Z., et al. (2026). The shrinking landscape of linguistic diversity in the age of large language models. *Nature Human Behaviour*. https://doi.org/10.1038/s41562-026-02550-0
+- Wang, Z., et al. (2025). Catch me if you can? Not yet. *Findings of EMNLP 2025*. https://aclanthology.org/2025.findings-emnlp.532/
+- Zheng, L., et al. (2023). Judging LLM-as-a-judge with MT-Bench and Chatbot Arena. https://arxiv.org/abs/2306.05685
+
+## Langue et corpus
+
+- Tutin, A. (2007). Autour du lexique et de la phraséologie des écrits scientifiques. *Revue française de linguistique appliquée*, XII-2. https://hal.archives-ouvertes.fr/hal-01336284
+- Scientext : https://anr.fr/Projet-ANR-06-CORP-0020
+- OpenITI et KITAB : https://kitab-project.org/corpus/about
+
+## Politiques
+
+- COPE, Authorship and AI tools : https://publicationethics.org/cope-position-statements/ai-author
+- APA JARS : https://apastyle.apa.org/jars ; PRISMA 2020 : https://www.prisma-statement.org/prisma-2020 ; CONSORT : https://equator-network.org/reporting-guidelines/consort/
+
+## Skills et outils
+
+- https://github.com/blader/humanizer
+- https://github.com/conorbronsdon/avoid-ai-writing
+- https://github.com/samber/cc-skills (humaniseur-fr)
+- https://github.com/Oskarhn/humanizer
+- https://github.com/Aboudjem/humanizer-skill
+- https://github.com/AdenCJM/writing-style
+- https://github.com/MohammedAfifi0/human-structure
+- https://github.com/sam-paech/slop-forensics
+- Guide communautaire : https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing
+
+## Textes d'auteur analysés (analyse seulement, non reproduits)
+
+- Meirieu, P. (2020). « L'école d'après »… avec la pédagogie d'avant ? https://meirieu.com/ACTUALITE/cafe-pedagogique-ecole-dapres.pdf
+- Meirieu, P. (s. d.). Freinet et les sciences de l'éducation. https://meirieu.com/ARTICLES/freinetetlesscienceseduc.pdf
+- Meirieu, P. (s. d.). Littérature et pédagogie : épilogue. https://www.meirieu.com/ARTICLES/CONCLUSION_LITTERATURE.pdf
+
+## Ajouts 0.3 et 0.4 (écriture, lecture, traduction, rhétorique)
+
+Statut indiqué entre crochets : [E] étude empirique, [T] théorie, [R] tradition rhétorique, [G] guide.
+
+- [T] Flower, L. et Hayes, J. R. (1981). A cognitive process theory of writing. *College Composition and Communication*, 32(4). https://doi.org/10.58680/ccc198115885
+- [E] Sommers, N. (1980). Revision strategies of student writers and experienced adult writers. *College Composition and Communication*, 31(4). https://eric.ed.gov/?id=EJ240356
+- [E] Miall, D. S. et Kuiken, D. (1994). Foregrounding, defamiliarization, and affect. *Poetics*, 22, 389-407. https://doi.org/10.1016/0304-422X(94)00011-5
+- [T] Menninghaus, W. et al. (2017). The Distancing-Embracing model of the enjoyment of negative emotions in art reception. *Behavioral and Brain Sciences*, 40. https://doi.org/10.1017/S0140525X17000309
+- [E] Gittel, B., Deutschländer, R. et Hecht, H. (2016). Réception de poésie lyrique. https://doi.org/10.1075/ssol.6.1.07git
+- [E] Jackson, J. C. et al. (2019). Emotion semantics show both cultural variation and universal structure. *Science*, 366, 1517-1522. https://doi.org/10.1126/science.aaw8160
+- [E] Sadoski, M., Goetz, E. T. et Fritz, J. B. (1993). Impact of concreteness on comprehensibility, interest, and memory for text. *Journal of Educational Psychology*, 85(2). https://doi.org/10.1037/0022-0663.85.2.291
+- [E] Sadoski, M., Kealy, W. A., Goetz, E. T. et Paivio, A. (1997). Concreteness and imagery effects in the written composition of definitions. *Journal of Educational Psychology*, 89, 518-526. https://doi.org/10.1037/0022-0663.89.3.518
+- [E] Sadoski, M., Goetz, E. T. et Rodriguez, M. (2000). Engaging texts: effects of concreteness on comprehensibility, interest, and recall in four text types. *Journal of Educational Psychology*, 92(1).
+- [E] Packard, G. et Berger, J. (2021). How concrete language shapes customer satisfaction. *Journal of Consumer Research*, 47(5), 787-806.
+- [E] Porter, B. et Machery, E. (2024). AI-generated poetry is indistinguishable from human-written poetry and is rated more favorably. *Scientific Reports*, 14. https://doi.org/10.1038/s41598-024-76900-1
+- [E] Chakrabarty, T., Ginsburg, J. C. et Dhillon, P. (2025-2026). Readers prefer outputs of AI trained on copyrighted books over expert human writers. arXiv:2510.13939.
+- [E] Marmonier, M., Bawden, R. et Sagot, B. (2026). Testing the deliteralization hypothesis in human and machine translation. arXiv:2605.25686.
+- [E] Zanotto, S. et Aroyehun, S. (2025). Linguistic and embedding-based profiling of texts generated by humans and large language models. arXiv:2507.13614.
+- [E] Muñoz-Ortiz, A., Gómez-Rodríguez, C. et Vilares, D. (2024). Contrasting linguistic patterns in human and LLM-generated news text. *Artificial Intelligence Review*. https://doi.org/10.1007/s10462-024-10903-2
+- [E] Doshi, A. R. et Hauser, O. P. (2024). Generative AI enhances individual creativity but reduces the collective diversity of novel content. *Science Advances*, 10(28). https://doi.org/10.1126/sciadv.adn5290
+- [E] Liang, W. et al. (2023). GPT detectors are biased against non-native English writers. *Patterns*. https://doi.org/10.1016/j.patter.2023.100779
+- [E] Alghallabi, W. et al. (2025). Fann or Flop: a multigenre, multiera benchmark for Arabic poetry understanding in LLMs. EMNLP. https://aclanthology.org/2025.emnlp-main.1023/
+- [E] Panickssery, A., Bowman, S. R. et Feng, S. (2024). LLM evaluators recognize and favor their own generations. NeurIPS.
+- [E] Zheng, L. et al. (2023). Judging LLM-as-a-judge with MT-Bench and Chatbot Arena. NeurIPS.
+- [T] Chafe, W. (1982). Integration and involvement in speaking, writing, and oral literature. In D. Tannen (dir.), *Spoken and Written Language*. Ablex.
+- [T] Tannen, D. (2007). *Talking Voices* (2e éd.). Cambridge University Press.
+- [T] Ducrot, O. (1984). *Le dire et le dit*. Minuit. Nølke, H. (2001). La ScaPoLine 2001. *Polyphonie, linguistique et littéraire*, III.
+- [T] Kerbrat-Orecchioni, C. (1986). *L'implicite*. Armand Colin.
+- [T] Hyland, K. (1998). *Hedging in Scientific Research Articles*. Benjamins. Fløttum, K., Dahl, T. et Kinn, T. (2006). *Academic Voices*. Benjamins.
+- [T] Berman, A. (1985). La traduction comme épreuve de l'étranger. *Texte*, 4. Baker, M. (1993). Corpus linguistics and translation studies. Blum-Kulka, S. (1986). Shifts of cohesion and coherence in translation.
+- [E] Johnstone, B. (1991). *Repetition in Arabic Discourse*. Benjamins. Johnstone (Koch), B. (1983). Presentation as proof. *Anthropological Linguistics*, 25(1).
+- [R] عبد القاهر الجرجاني، دلائل الإعجاز.
+- [G] CONSORT, extension aux essais en grappes (2012). https://www.bmj.com/content/345/bmj.e5661 ; réseau EQUATOR : https://www.equator-network.org/
