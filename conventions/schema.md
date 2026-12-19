@@ -6,7 +6,7 @@ Le skill distingue trois couches.
 2. **Conventions institutionnelles** (ce dossier) : règles d'une revue, d'une école doctorale, d'un laboratoire ou d'un encadrement. Elles se chargent sur demande, pour un genre donné.
 3. **Couche auteur privée** : règles et préférences propres à une personne. Même format que les conventions, avec `"portee": "auteur"`. Elle se range dans `prive/` (ignoré par git) ou hors du dépôt, et n'entre jamais dans une archive ou une publication.
 
-Le dépôt ne contient que des exemples **fictifs**. Aucune règle réelle d'une personne nommée, aucun extrait de manuscrit, aucun échange de jury.
+Le dépôt contient des jeux de règles illustratifs pour institutions fictives. Ils peuvent recouper des pratiques réelles généralisées, ne constituent pas des règlements officiels et ne sont attribués à aucune personne nommée. Aucun extrait de manuscrit ni échange de jury.
 
 ## Format
 
@@ -16,7 +16,7 @@ Le dépôt ne contient que des exemples **fictifs**. Aucune règle réelle d'une
   "portee": "institution | revue | encadrement | auteur",
   "langue": "fr",
   "genres": ["these", "article"],
-  "provenance": "d'où viennent ces règles (document, date) ; fictif dans le dépôt",
+  "provenance": "d'où viennent ces règles (document, date) ; provenance et statut illustratif dans le dépôt",
   "regles": [ { "id": "...", "type": "...", "message": "...", ... } ]
 }
 ```

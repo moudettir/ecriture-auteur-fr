@@ -37,4 +37,4 @@ Le modèle lit `SKILL.md`, puis seulement les fichiers utiles au mandat : un mod
 
 ## Versions
 
-La base technique (scripts, tests) est figée à 0.3.2 : la constante `VERSION` des scripts reste `0.3.2`, car elle sert à vérifier la compatibilité des profils. Le contenu rédactionnel du skill porte la version 0.4.0.
+La base technique (scripts, tests) est figée à 0.3.2 : la constante `VERSION` des scripts reste `0.3.2`, car elle sert à vérifier la compatibilité des profils. Le contenu rédactionnel du skill porte la version 0.4.1 candidate.

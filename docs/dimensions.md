@@ -1,6 +1,6 @@
 # Les dix-sept dimensions
 
-Carte adoptée pour la V0.4. Aucune note, aucun poids, aucun score agrégé ; l'activation dépend du mandat, du genre et du lecteur.
+Carte adoptée pour la V0.4 (inchangée dans le candidat 0.4.1). Aucune note, aucun poids, aucun score agrégé ; l'activation dépend du mandat, du genre et du lecteur.
 
 | Groupe | Dimension | Où dans le skill | Couverture 0.4.0 |
 | --- | --- | --- | --- |
@@ -21,5 +21,7 @@ Carte adoptée pour la V0.4. Aucune note, aucun poids, aucun score agrégé ; l'
 | | D17 Situation d'énonciation, destinataire, adresse | `fiches/D17`, `15-oral-implicite-et-moment.md` | partielle |
 | Boucle et validation | D14 Révision récursive | `01-noyau.md`, `16-revue-contradictoire.md` | partielle |
 | | D16 Réception et diversité | `12-evaluation.md`, `fiches/D00`, pilote B | partielle |
+
+Le module optionnel `references/variation-francophone.md` explore la langue seconde et la variation francophone sous D11/D12/D13. Une éventuelle D18 est à arbitrer après lecture et essai ; elle n’est pas comptée ici.
 
 « Partielle » signifie : règles et exemples présents, efficacité non évaluée. Les axes de travail transversaux (profondeur de la pensée, pluralité des sentiments, richesse lexicale, rythme, implicite, prévisibilité et surprise pertinente, incarnation, singularité, intégrité et retenue) se répartissent dans ces dimensions sans en créer de nouvelles.

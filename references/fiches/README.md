@@ -2,7 +2,7 @@
 
 Une fiche par dimension d'écriture, à charger selon le mandat. Chaque fiche suit le même plan : définition ; statut de preuve ; signaux observables ; exemple réussi ; version aplatie (fictive, écrite pour l'exemple) ; intervention minimale ; contre-exemple (où intervenir nuit) ; test humain ; limites ; croisements.
 
-Les exemples littéraires sont des œuvres du domaine public citées brièvement (éditions dans `docs/microcorpus.md`). Le couple chef-d'œuvre et version aplatie montre une perte possible ; il ne prouve pas l'efficacité du skill, et la qualité n'est jamais la proximité avec un auteur célèbre. Plusieurs réussites différentes sont toujours possibles (voir `D00-diversite-stylistique.md`).
+Les exemples littéraires privilégient les œuvres anciennes citées brièvement, les analyses de procédés et les exemples originaux (éditions et incertitudes dans `docs/microcorpus.md`, politique dans `docs/droits-et-sources.md`). Le couple chef-d'œuvre et version aplatie montre une perte possible ; il ne prouve pas l'efficacité du skill, et la qualité n'est jamais la proximité avec un auteur célèbre. Plusieurs réussites différentes sont toujours possibles (voir `D00-diversite-stylistique.md`).
 
 | Fichier | Dimension |
 | --- | --- |

@@ -1,5 +1,13 @@
 # Journal des versions
 
+## 0.4.1 (candidat)
+
+- Protocole B autonome, sans modifier ses matériaux gelés.
+- Clarification des droits de consultation, de la provenance des conventions et du parcours historique.
+- Routage court, installation documentée, contre-exemples à la retenue systématique, répertoire lexical par décisions.
+- Diversification des références et des exemples fictifs ; extension francophone candidate (D18 à arbitrer).
+- Base technique 0.3.2 inchangée ; aucune évaluation rédactionnelle menée.
+
 ## 0.4.0 (18 décembre 2026)
 
 Version fonctionnelle centrée sur la qualité rédactionnelle en français. Base technique 0.3.2 inchangée (scripts, tests, constante `VERSION` des scripts).
@@ -17,7 +25,7 @@ Version fonctionnelle centrée sur la qualité rédactionnelle en français. Bas
 
 ## 0.3.2 (18 décembre 2026)
 
-Lot de fermeture après l'audit E011 : résidus B11-01 à B11-04 reproduits puis corrigés, B11-05 documenté. La 0.3.1 reste disponible (archive Drive inchangée, commit 941217c).
+Lot de fermeture après un audit contradictoire : quatre résidus reproduits puis corrigés et un point de transparence documenté.
 
 - B11-01 : un profil n'est comparé que s'il a la même version d'outil et le même schéma (`schema_profil`), sans migration supposée ; paramètres de situation, type, découpage, taille et fréquences exigés ; genre du texte obligatoire (`--genre`) et identique à celui du profil ; comparaison refusée si le texte fait moins de la moitié d'un segment de référence.
 - B11-02 : année booléenne ou hors quatre chiffres refusée ; champs facultatifs (oeuvre, licence, uri, decision_type_texte) contrôlés ; clé répétée dans une entrée et fichier décrit deux fois refusés ; `type_texte` et `source_droits` obligatoires ; `licence-ouverte` exige la licence exacte. Messages d'erreur regroupés.
@@ -30,7 +38,7 @@ Lot de fermeture après l'audit E011 : résidus B11-01 à B11-04 reproduits puis
 
 ## 0.3.1 (18 décembre 2026)
 
-Consolidation après l'audit E009 de ChatGPT : les sept anomalies A09 ont été reproduites sur la 0.3.0, puis corrigées. La 0.3.0 reste disponible (archive Drive inchangée, commit 08d2d99).
+Consolidation après un audit contradictoire : sept anomalies de la version 0.3.0 reproduites puis corrigées.
 
 - A09-01 : auteurs et œuvres comptés après exclusion des fichiers inexploitables ; profil de genre refusé sous deux auteurs ou deux œuvres (sauf `--exploratoire`, étiqueté).
 - A09-02 : doublons de contenu repérés par empreinte normalisée et refusés ; provenance contradictoire signalée ; les tests utilisent désormais des textes synthétiques distincts.
@@ -40,7 +48,7 @@ Consolidation après l'audit E009 de ChatGPT : les sept anomalies A09 ont été 
 - A09-06 : `--type-texte poesie` (abstention) et repérage des vers ponctués ; paragraphes brefs mais complets (cinq mots et ponctuation finale) désormais mesurés.
 - A09-07 : segments formés de phrases entières ; longueur réelle, couverture et fichiers exclus enregistrés ; aucun auteur au-delà de la moitié des segments (plafond) ; écart-type entre auteurs rapporté à côté de l'écart-type entre segments.
 - Autres : nombres décimaux comptés comme un mot ; liste d'abréviations étendue ; avertissement quand la langue n'est pas confirmée.
-- Trois couches : noyau public, conventions configurables (`conventions/`, `scripts/conventions.py`, option `--conventions`), couche auteur privée hors dépôt. Exemple de conventions entièrement fictif.
+- Trois couches : noyau public, conventions configurables (`conventions/`, `scripts/conventions.py`, option `--conventions`), couche auteur privée hors dépôt. Exemple illustratif de conventions, sans attribution à une institution.
 - `references/16-revue-contradictoire.md` (nouveau) : cinq fonctions d'examen, objections vérifiables, aucune note, jamais présentée comme un jury.
 - `references/17-principes-issus-de-la-pratique.md` (nouveau) : enseignements transférables, sans document ni règle nominative.
 - `evals/cas-fictifs.md` (nouveau) : six situations orales, trois cas d'intégrité scientifique, un cas de revue contradictoire, tous fictifs.
@@ -52,7 +60,7 @@ Consolidation après l'audit E009 de ChatGPT : les sept anomalies A09 ont été 
 
 ## 0.3.0 (18 décembre 2026)
 
-Correctifs des anomalies A05 signalées par ChatGPT (E007 bis), reproduites avant correction, et apports de l'expertise E008. La 0.2.0 reste disponible (branche `archive-0.2.0`, archive Drive inchangée).
+Correctifs des anomalies reproduites avant correction et apports d’une contre-expertise contradictoire.
 
 - `scripts/fr_metrics.py` : plus de plancher artificiel à 1 mot ; statut d'applicabilité (prose, arabe, vers ou texte non ponctué, aucune prose) ; jonction des retours à la ligne manuels seulement au milieu d'une phrase ; découpage des phrases corrigé (guillemets français espacés, phrases brèves conservées, abréviations « M. », « p. », numéros de section et intertitres écartés) ; chiffres comptés comme mots.
 - `scripts/profil_reference.py` : manifeste `--sources` obligatoire (auteur, titre, date, édition, droits ; date postérieure à 2022 refusée) ; profil mono-fichier ou mono-auteur refusé sauf `--exploratoire`, alors étiqueté ; paramètres, version et empreintes SHA-256 enregistrés ; avertissement si un fichier domine.
@@ -73,7 +81,7 @@ Correctifs des anomalies A05 signalées par ChatGPT (E007 bis), reproduites avan
 
 ## 0.1.0 (18 décembre 2026)
 
-Première version, issue des entrées E001 à E005 du registre du projet.
+Première version, issue de la conception et des revues contradictoires décrites dans `docs/parcours.md`.
 
 - `SKILL.md` : noyau, ordre de priorité, déroulement, livrable.
 - `references/` : treize fichiers (noyau, mandat, modules scientifique, littéraire et philosophique, traduction, professionnel ; langue française ; figures et fonctions ; registre d'erreurs à deux familles ; modèle de couche auteur ; références humaines ; évaluation ; intégrité).

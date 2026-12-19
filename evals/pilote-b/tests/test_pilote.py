@@ -82,7 +82,7 @@ class TestAssemblageEtAveugle(unittest.TestCase):
 
 
 class TestDecision(unittest.TestCase):
-    """Règle G15-05 après correction E017 (anomalie 1)."""
+    """Règle de décision après correction des contrôles d’admissibilité."""
 
     def preparer(self, d, c0_statut="admissible", noter_c0=True, b6_lignes=None, note_c1=3, note_c0=2):
         d = Path(d)

@@ -3,7 +3,7 @@
   "portee": "encadrement",
   "langue": "fr",
   "genres": ["these", "article"],
-  "provenance": "Exemple entièrement fictif construit pour les tests ; ne reproduit les règles d'aucune personne ni d'aucune institution réelle.",
+  "provenance": "Jeu de règles illustratif pour les tests, fondé sur des conventions rédactionnelles plausibles et sur des enseignements généralisés de la pratique. Le laboratoire est fictif ; ce fichier n'est ni le règlement officiel d'une institution ni une attribution à un encadrant. Seuils et exclusions sont illustratifs, à adapter.",
   "regles": [
     {"id": "L1", "type": "caractere_exclu", "caractere": "—", "message": "tiret cadratin exclu dans le corps du texte"},
     {"id": "L2", "type": "phrase_ouverte_par_nombre", "message": "phrase ouverte par un nombre, un signe ou un pourcentage"},

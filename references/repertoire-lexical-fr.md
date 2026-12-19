@@ -4,7 +4,7 @@ Ressource de consultation pour la fiche D11. Le mot juste, pas le mot rare. Les 
 
 Le registre suit la situation (D17). Courant ne veut pas dire familier ; soutenu ne veut pas dire ampoulé ; scientifique ne veut pas dire abstrait. Une préférence lexicale personnelle reste dans la couche auteur.
 
-Statut : répertoire candidat, exemples originaux et fictifs, non encore validés par des lecteurs. Source de la première version : complément D11 du projet (ChatGPT, 18 décembre 2026).
+Statut : répertoire candidat, exemples originaux et fictifs, non encore validés par des lecteurs. Ressource élaborée pour le référentiel D11 (18 décembre 2026).
 
 ## 1. Carte par intentions
 
@@ -42,24 +42,24 @@ Statut : répertoire candidat, exemples originaux et fictifs, non encore validé
 
 ## 2. Désencombrer sans appauvrir
 
-Jamais de remplacement global ; l'équivalence dépend du contexte.
+Ne pas partir d’une tournure à éliminer. Si le texte est clair et la tournure utile, la conserver. Quand un obstacle est réel, poser une question sur le sens et n'intervenir que si la réponse est attestée. Expliquer mentalement pourquoi le changement améliore ce passage ; si aucune raison précise ne se présente, s'arrêter.
 
-| Tournure encombrée | Possibilités | Vigilance |
+| Formulation à examiner en contexte | Question à poser | Cas où la conserver ou s’abstenir |
 | --- | --- | --- |
-| procéder à une analyse de | examiner, étudier, chercher à comprendre | garder « analyse de variance » |
-| opérer une transformation | changer, modifier, faire évoluer | changement n'est pas amélioration |
-| mettre en œuvre des actions | agir, organiser des séances, prendre des mesures | ne pas préciser ce que la source ne dit pas |
-| mobiliser des ressources | utiliser les moyens disponibles, faire appel à quelqu'un | le sens concret dépend des ressources |
-| assurer l'optimisation du dispositif | améliorer le dispositif, mieux organiser le travail | intention n'est pas gain démontré |
-| favoriser l'émergence d'un dialogue | permettre aux personnes de se parler, ouvrir la discussion | favoriser n'est pas garantir |
-| créer une dynamique de coopération | apprendre à travailler ensemble, coopérer | intensité et chronologie |
-| engendrer des répercussions | avoir des conséquences, peser sur | une association n'est pas un effet |
-| constituer un facteur déterminant | jouer un rôle, compter, être décisif | « décisif » est fort |
-| les interactions au sein du collectif | les échanges dans le groupe | garder « interaction groupe × temps » |
-| l'expression d'un ressenti affectif | dire ce que l'on ressent | seulement si attesté |
-| une complexité multidimensionnelle | nommer les difficultés qui s'entrecroisent | ne pas les inventer |
-| à l'issue de ce processus | à la fin, après cela | « au terme de » reste légitime en registre soutenu |
-| dans cette perspective, il convient de souligner que | donner directement l'idée | une suppression vaut souvent mieux qu'un synonyme |
+| procéder à une analyse de | S'agit-il d'examiner, de calculer, de comparer ou d'interpréter ? | analyse de variance, analyse juridique : le terme peut être nécessaire |
+| opérer une transformation | Qu'est-ce qui change exactement ? | changement ne signifie pas amélioration |
+| mettre en œuvre des actions | Les actions sont-elles nommées et précisées dans la source ? | garder l'expression si la catégorie d'actions, non leur détail, est pertinente |
+| mobiliser des ressources | De quels moyens, personnes ou fonds parle-t-on ? | ne jamais les inventer |
+| assurer l'optimisation du dispositif | Est-ce une intention ou un résultat démontré ? | ne pas renforcer la promesse ni la mesure |
+| favoriser l'émergence d'un dialogue | S'agit-il d'une possibilité, d'une invitation ou d'un effet mesuré ? | favoriser n'est pas garantir |
+| créer une dynamique de coopération | Quel changement dans la coopération est documenté ? | ne pas fabriquer de chronologie |
+| engendrer des répercussions | La causalité est-elle établie ? | une association n'est pas un effet |
+| constituer un facteur déterminant | Quel est le degré de certitude autorisé ? | conserver la prudence de la source |
+| les interactions au sein du collectif | Quel type d'interaction est envisagé ? | « interaction groupe × temps » est un terme statistique |
+| l'expression d'un ressenti affectif | Qui éprouve quoi, sur quelle base ? | ne pas inventer l'affect |
+| une complexité multidimensionnelle | Quelles dimensions sont effectivement distinguées ? | le terme peut être défini et rigoureux |
+| à l'issue de ce processus | Quel enchaînement temporel faut-il comprendre ? | une locution soutenue peut être exacte |
+| dans cette perspective, il convient de souligner que | Le connecteur porte-t-il une relation réelle ? | préserver une transition qui aide le raisonnement |
 
 ## 3. Locutions d'articulation
 

@@ -84,3 +84,9 @@ Statut indiqué entre crochets : [E] étude empirique, [T] théorie, [R] traditi
 - [E] Johnstone, B. (1991). *Repetition in Arabic Discourse*. Benjamins. Johnstone (Koch), B. (1983). Presentation as proof. *Anthropological Linguistics*, 25(1).
 - [R] عبد القاهر الجرجاني، دلائل الإعجاز.
 - [G] CONSORT, extension aux essais en grappes (2012). https://www.bmj.com/content/345/bmj.e5661 ; réseau EQUATOR : https://www.equator-network.org/
+
+## Contacts de langues et francophonie (extension candidate)
+
+- El Houdna, B. (2015). Les interférences linguistiques entre le français et l’arabe marocain dans les productions écrites d’élèves du Baccalauréat. *Langues, Cultures et Sociétés*, 1(1), 30–44. https://doi.org/10.48384/IMIST.PRSM/lcs-v1i1.3222 (résumé consulté ; population scolaire).
+- Lahrouchi, M. Arabe marocain : grammaire. LGMEF, CNRS et Université Paris 8. https://lgidf.cnrs.fr/node/8 (ressource contrastive).
+- Organisation internationale de la Francophonie. Diversité linguistique. https://www.francophonie.org/diversite-linguistique-79 (cadre institutionnel).

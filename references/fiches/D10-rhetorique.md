@@ -16,7 +16,7 @@
 - Asyndète et gradation : « Je le vis, je rougis, je pâlis » (Racine).
 - Anaphore de résolution : « J'irai par la forêt, j'irai par la montagne » (Hugo).
 - Analogie qui fait comprendre : le Poète « semblable au prince des nuées », dont les « ailes de géant l'empêchent de marcher » (Baudelaire).
-- Formule d'irréductibilité : « Par ce que c'estoit luy ; par ce que c'estoit moy » (Montaigne). Le refus d'expliquer est l'explication.
+- Formule d'irréductibilité : Montaigne, « De l’amitié » : « Par ce que c’estoit luy ; par ce que c’estoit moy » ([transcription de l’exemplaire de Bordeaux, I, 28](https://fr.wikisource.org/wiki/Essais/Livre_I/Chapitre_28), graphie vérifiée dans cette transcription, fac-similé non collationné). Le refus d’expliquer par une cause générale est l’explication.
 
 **Version aplatie (fictive), figures empilées.** « Non seulement l'école transmet, mais elle transforme ; elle forme, elle informe, elle transforme ; car éduquer, ce n'est pas remplir un vase, c'est allumer un feu. » Aucune figure ne sert une idée propre.
 

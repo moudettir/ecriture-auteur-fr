@@ -1,15 +1,17 @@
 # Parcours du projet
 
-Le skill est né d'un travail contradictoire entre un auteur, ChatGPT et Claude, consigné dans un registre numéroté.
+Le skill est né d'un travail contradictoire entre un auteur, ChatGPT et Claude, avec des revues méthodologiques successives.
 
 | Étape | Date | Contenu |
 | --- | --- | --- |
-| E001 | 17 décembre 2026 | Charte V1.0 rédigée par ChatGPT : hiérarchie des contraintes, branches scientifique et littéraire, refus des scores de détecteurs |
-| E002 | 17 décembre 2026 | Contre-expertise de Claude : hiérarchie en six rangs, couche auteur, diagnostic avant réécriture, protection des références culturelles, contrôle de reporting et de fidélité |
-| E003 | 18 décembre 2026 | Revue de ChatGPT : l'intégrité n'est pas un rang mais une condition ; couche auteur par genre ; rectification des inférences trop fortes ; sources arabes |
-| E004 | 18 décembre 2026 | Prototype modulaire V1.1-M et protocole pilote sur matériaux neutres |
-| E005 | 18 décembre 2026 | Revue de Claude : contamination par les préférences du compte, asymétrie entre conditions, cas de retenue, triades, règle de décision ; architecture à double référence ; écrits de l'auteur antérieurs à l'IA ; cas Meirieu |
+| Charte initiale | 17 décembre 2026 | Charte V1.0 rédigée par ChatGPT : hiérarchie des contraintes, branches scientifique et littéraire, refus des scores de détecteurs |
+| Contre-expertise | 17 décembre 2026 | Contre-expertise de Claude : hiérarchie en six rangs, couche auteur, diagnostic avant réécriture, protection des références culturelles, contrôle de reporting et de fidélité |
+| Revue méthodologique | 18 décembre 2026 | Revue de ChatGPT : l'intégrité n'est pas un rang mais une condition ; couche auteur par genre ; rectification des inférences trop fortes ; sources arabes |
+| Prototype | 18 décembre 2026 | Prototype modulaire V1.1-M et protocole pilote sur matériaux neutres |
+| Revue du pilote | 18 décembre 2026 | Revue de Claude : contamination par les préférences du compte, asymétrie entre conditions, cas de retenue, triades, règle de décision ; architecture à double référence ; références de voix antérieures à l’assistance IA ; cas Meirieu |
 | Dépôt | 18 décembre 2026 | Première version du skill (0.1.0) |
+
+Le dépôt démarre avec un historique neuf en V0.4.0 ; les versions décrites dans le CHANGELOG antérieures à ce dépôt ne sont pas des tags GitHub. Les assistants ont contribué à la conception et aux revues ; la responsabilité éditoriale reste humaine.
 
 ## Choix structurants
 
