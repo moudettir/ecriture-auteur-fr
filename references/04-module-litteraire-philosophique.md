@@ -23,7 +23,7 @@ Une fin peut conclure, ouvrir, déplacer la question ou s'arrêter parce que la 
 
 ## Genre hybride
 
-L'essai pédagogique et philosophique mêle légitimement témoignage, fiction, références, digressions et métaphores. Ce mélange n'est pas un défaut ; il se juge à ce qu'il fait comprendre.
+L'essai pédagogique et philosophique mêle légitimement témoignage, fiction, références, digressions et métaphores. Ce mélange n'est pas un défaut ; il se juge à ce qu'il fait comprendre ou éprouver. Distinguer une perte de référent involontaire d'un déplacement du regard ou d'un silence voulu. Un retour n'a pas besoin d'être annoncé si le motif suffit. Voir `cohesion-progression-fr.md`.
 
 ## Poésie
 

@@ -1,14 +1,14 @@
 # Les dix-sept dimensions
 
-Carte adoptée pour la V0.4 (inchangée dans le candidat 0.4.2). Aucune note, aucun poids, aucun score agrégé ; l'activation dépend du mandat, du genre et du lecteur.
+Carte adoptée pour la V0.4, conservée dans le candidat 0.5.0. Aucune note, aucun poids, aucun score agrégé ; l'activation dépend du mandat, du genre et du lecteur.
 
-| Groupe | Dimension | Où dans le skill | Couverture 0.4.0 |
+| Groupe | Dimension | Où dans le skill | Couverture 0.5.0 candidate |
 | --- | --- | --- | --- |
 | Garde-fous toujours actifs | D01 Intégrité | `SKILL.md`, `13-integrite.md` | forte |
 | | D02 Mandat et intention de l'auteur | `02-mandat.md`, `01-noyau.md` | partielle |
 | | D15 Retenue et non-régression | `01-noyau.md` (règle 11), cas R, B6 | partielle (pas de contrôle avant/après outillé) |
-| Choix selon le contexte | D03 Construction et profondeur de la pensée | `fiches/D03` | partielle |
-| | D04 Contrepoints et mouvements thématiques | `fiches/D04` | partielle |
+| Choix selon le contexte | D03 Construction et profondeur de la pensée | `fiches/D03`, `cohesion-progression-fr.md` | partielle |
+| | D04 Contrepoints et mouvements thématiques | `fiches/D04`, `cohesion-progression-fr.md` | partielle |
 | | D05 Dynamique et pluralité affectives | `fiches/D05` | partielle |
 | | D06 Voix, focalisation, polyphonie énonciative | `fiches/D06` (garde-fou si attribution ou modalité en jeu) | partielle |
 | | D07 Implicite et temporalité de la révélation | `fiches/D07`, `15-oral-implicite-et-moment.md` | partielle |
@@ -25,5 +25,7 @@ Carte adoptée pour la V0.4 (inchangée dans le candidat 0.4.2). Aucune note, au
 Le module optionnel `references/variation-francophone.md` explore la langue seconde et la variation francophone sous D11/D12/D13. Une éventuelle D18 est à arbitrer après lecture et essai ; elle n’est pas comptée ici.
 
 Le principe transversal `references/langue-partagee-et-reemploi.md` (langue commune, citation, allusion, réemploi légitime) s'appuie sur D01, D06, D10 et D11 ; il ne crée pas de dimension.
+
+Le module `references/cohesion-progression-fr.md` approfondit D03 et D04 avec les références, les enchaînements, les relations entre idées et les structures de genre ; il croise D06, D07, D12 et D17. Il ne crée pas de dimension et ses cas restent à évaluer.
 
 « Partielle » signifie : règles et exemples présents, efficacité non évaluée. Les axes de travail transversaux (profondeur de la pensée, pluralité des sentiments, richesse lexicale, rythme, implicite, prévisibilité et surprise pertinente, incarnation, singularité, intégrité et retenue) se répartissent dans ces dimensions sans en créer de nouvelles.

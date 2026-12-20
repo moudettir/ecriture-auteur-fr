@@ -17,12 +17,13 @@ references/
   expressions-naturelles-fr.md   locutions, registres et situations
   langue-partagee-et-reemploi.md  langue commune, sources et citation
   variation-francophone.md       langue seconde et variétés
+  cohesion-progression-fr.md     reprises, relations, progression selon le genre
   apports-litterature-arabe.md  procédés arabes et leurs pistes en français
   fiches/                    dix fiches opérationnelles ; carte des 17 dimensions dans docs/
 conventions/                 format des règles configurables, exemple fictif
 scripts/                     audit_fr, profil_reference, conventions, fr_metrics (base 0.3.2 gelée)
 tests/                       tests des scripts
-evals/                       cas pilotes, cas fictifs, pilote-b/ (consignes gelées, outils, tests)
+evals/                       cas pilotes, cas fictifs, cas-cohesion.md, pilote-b/ (consignes gelées, outils, tests)
 docs/                        dimensions, microcorpus, sources, benchmark, parcours
 ```
 
@@ -40,4 +41,4 @@ Le modèle lit `SKILL.md`, puis seulement les fichiers utiles au mandat : un mod
 
 ## Versions
 
-La base technique (scripts, tests) est figée à 0.3.2 : la constante `VERSION` des scripts reste `0.3.2`, car elle sert à vérifier la compatibilité des profils. Le contenu rédactionnel du skill porte la version 0.4.2 candidate consolidée.
+La base technique (scripts, tests) est figée à 0.3.2 : la constante `VERSION` des scripts reste `0.3.2`, car elle sert à vérifier la compatibilité des profils. Le contenu rédactionnel du skill porte la version 0.5.0 candidate.

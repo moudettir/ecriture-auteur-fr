@@ -12,6 +12,10 @@ Protocole autonome, droits et provenance, installation, route courte, contre-exe
 
 Langue partagée, citation et réemploi ; répertoire d'expressions et nuances affectives, cas d'essai hors pilote B. La qualité d'un texte se juge selon son genre et son propos, non d'après l'imprévisibilité ou la nouveauté des phrases.
 
+## Enrichissement du candidat 0.5.0
+
+Cohésion et progression : reprises, relations fondées, critères de continuité et de rupture, structures selon le genre, quatorze cas fictifs à essayer hors pilote B. D03 et D04 approfondies ; les dix-sept dimensions restent inchangées.
+
 ## Prochaines étapes
 
 1. **Usage réel.** Employer le skill sur des textes variés, consigner ce qui réussit et ce qui échoue, corriger par petites versions.
@@ -19,6 +23,6 @@ Langue partagée, citation et réemploi ; répertoire d'expressions et nuances a
 3. **Contrôle avant/après.** Outil qui compare source et révision : faits, chiffres, modalités, citations, voix.
 4. **Répertoire lexical.** Enrichissement par familles, avec exemples originaux et statut de validation.
 5. **Microcorpus.** Éditions à fixer, textes calmes, prose narrative, écrits scientifiques français ouverts.
-6. **Publication.** Licence MIT choisie, dépôt privé neuf ; revue des droits et validation de l’auteur avant passage public.
+6. **Publication.** Licence MIT choisie et dépôt devenu public ; maintenir la revue des droits et de provenance avant les nouvelles versions.
 7. **Variation et langue seconde.** Module optionnel candidat, à évaluer avec des lecteurs francophones de plusieurs régions avant décision d’ajouter D18.
-8. **Autres angles morts.** Cohésion phrase à phrase, titres et résumés, synthèse/paraphrase sourcée, lisibilité, humour et conventions inclusives configurables. Les traiter dans les dimensions existantes avant d’en créer de nouvelles.
+8. **Autres angles morts.** Titres et résumés, synthèse/paraphrase sourcée, lisibilité, humour et conventions inclusives configurables. Les traiter dans les dimensions existantes avant d’en créer de nouvelles.

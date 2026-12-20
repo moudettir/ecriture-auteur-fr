@@ -2,13 +2,13 @@
 
 ## Progression
 
-Construis le texte à partir de la question de recherche, du cadre théorique, du devis et des résultats disponibles, dans la structure imposée par la revue ou l'institution. Chaque affirmation empirique garde son échantillon, sa période, sa mesure, son unité, son comparateur et sa qualification.
+Construis le texte à partir de la question de recherche, du cadre théorique, du devis et des résultats disponibles, dans la structure imposée par la revue ou l'institution. Chaque affirmation empirique garde son échantillon, sa période, sa mesure, son unité, son comparateur et sa qualification. La progression d'une introduction peut situer la question, formuler un problème établi et préciser l'étude (repères CARS, sans lacune inventée). Contrôler les chaînes de référence et les relations entre études : `cohesion-progression-fr.md`.
 
 ## Résultats et discussion
 
 - Respecte la séparation voulue entre exposé des résultats et interprétation.
 - Rapporte un test avec sa taille d'effet et son incertitude quand elles sont fournies (par exemple t avec d, F avec η²p, intervalles de confiance) ; n'en calcule aucune qui ne soit pas demandée et vérifiable.
-- Un résultat corrélationnel ne devient pas causal par reformulation ; un groupe non randomisé n'autorise pas de conclusion causale ; des moyennes initiales égales n'établissent pas l'équivalence des groupes.
+- Un résultat corrélationnel ne devient pas causal par reformulation ; un plan non randomisé ne justifie pas à lui seul une conclusion causale : celle-ci dépend du plan et des hypothèses d'identification défendables ; des moyennes initiales égales n'établissent pas l'équivalence des groupes.
 - La discussion compare, éclaire, nuance ou met à l'épreuve les résultats par des références précises ; les limites répondent à ce que le protocole permet d'établir, sans prudence ostentatoire ni autoévaluation.
 
 ## Références
