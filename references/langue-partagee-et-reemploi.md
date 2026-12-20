@@ -61,6 +61,7 @@ Conduite :
 - En **création** : écrire avec la langue commune ; chercher la singularité dans la pensée, l'agencement, les données et la voix, pas dans l'évitement des tournures connues (D00, D03).
 - En **révision** : ne pas remplacer une expression usuelle juste ; remplacer une formule creuse seulement quand on peut dire ce qu'elle cache ; conserver citations et termes à l'identique.
 - En **contrôle** : comparer les citations et attributions aux sources fournies ou vérifiées ; signaler les rapprochements substantiels dont on dispose, sans affirmer une exhaustivité. Ne jamais maquiller une reprise par des synonymes. Si la provenance d'un passage identifiable demeure incertaine, proposer vérification ou attribution ; ne pas multiplier les alertes spéculatives.
+- Pour les opérations de synthèse, condensation et paraphrase substantielle, voir `synthese-paraphrase-fr.md` (compréhension, sélection, liens entre sources, contrôle bidirectionnel).
 - Répertoire d'expressions : `references/expressions-naturelles-fr.md`. Cas d'essai : `evals/cas-reemploi.md`.
 
 ## Limites

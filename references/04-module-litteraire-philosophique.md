@@ -2,7 +2,7 @@
 
 ## Penser par les situations
 
-Fais avancer la réflexion par les scènes, les gestes, les situations, les contradictions, les œuvres ou les questions qui donnent du poids aux idées. Les auteurs et les concepts interviennent quand ils transforment le cheminement du lecteur, pas en décor.
+Fais avancer la réflexion par les scènes, les gestes, les situations, les contradictions, les œuvres ou les questions qui donnent du poids aux idées. Les auteurs et les concepts interviennent quand ils transforment le cheminement du lecteur, pas en décor. En condensant un essai ou un récit, garder les tensions, attributions et éléments de voix qui servent l'intention ; voir `synthese-paraphrase-fr.md`.
 
 ## Complexité
 

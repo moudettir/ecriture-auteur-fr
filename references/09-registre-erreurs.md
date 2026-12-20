@@ -32,6 +32,8 @@ Ce sont les erreurs qu'un assistant introduit dans un texte fluide, et qui écha
 | Provenance | une procédure attribuée à une publication qui ne la décrit pas | vérifier que la source citée contient bien ce qu'on lui prête |
 | Relation ajoutée | une juxtaposition convertie en causalité, une concession changée en consensus | confronter le lien, pas seulement les mots, au dossier |
 | Chaîne déformée | terme stable remplacé par un autre concept, attribution déplacée | vérifier l'identité des référents et la portée des citations |
+| Condensation trompeuse | condition, négation ou contre-résultat décisif omis | comparer dans les deux sens, source vers texte et texte vers source, selon le mandat |
+| Fusion de sources | deux documents du même échantillon comptés comme deux études indépendantes ; citation d'un résumé présentée comme lecture intégrale | vérifier provenance, périmètre et pièces effectivement lues |
 | Ton | prudence ostentatoire, autoévaluation, négation défensive (« ce travail ne prétend pas… ») | supprimer ce qui répond à une objection que personne n'a faite |
 
 ## Registre personnel
