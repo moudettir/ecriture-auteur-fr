@@ -13,7 +13,7 @@ Construis le texte à partir de la question de recherche, du cadre théorique, d
 
 ## Références
 
-Vérifie chaque référence ajoutée ou modifiée sur la source ou sur Crossref quand les outils le permettent. Un DOI valide ne prouve pas que la source soutient l'affirmation : vérifie le lien entre source et phrase. Ne fabrique ni référence, ni DOI, ni résultat. Signale toute source inaccessible.
+Vérifie chaque référence ajoutée ou modifiée sur la source ou sur Crossref quand les outils le permettent. Un DOI valide ne prouve pas que la source soutient l'affirmation : vérifie le lien entre source et phrase. Ne fabrique ni référence, ni DOI, ni résultat. Signale toute source inaccessible, et distingue résumé ou extrait consulté et texte intégral. Pour les revues et comparaisons de plusieurs études, voir `synthese-paraphrase-fr.md` : ne pas transformer des documents dépendants en confirmations indépendantes, des mesures différentes en résultat commun ou une divergence en consensus.
 
 ## Conformité
 

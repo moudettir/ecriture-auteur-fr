@@ -1,8 +1,8 @@
 # Les dix-sept dimensions
 
-Carte adoptée pour la V0.4, conservée dans le candidat 0.5.0. Aucune note, aucun poids, aucun score agrégé ; l'activation dépend du mandat, du genre et du lecteur.
+Carte adoptée pour la V0.4, conservée dans le candidat 0.6.0. Aucune note, aucun poids, aucun score agrégé ; l'activation dépend du mandat, du genre et du lecteur.
 
-| Groupe | Dimension | Où dans le skill | Couverture 0.5.0 candidate |
+| Groupe | Dimension | Où dans le skill | Couverture 0.6.0 candidate |
 | --- | --- | --- | --- |
 | Garde-fous toujours actifs | D01 Intégrité | `SKILL.md`, `13-integrite.md` | forte |
 | | D02 Mandat et intention de l'auteur | `02-mandat.md`, `01-noyau.md` | partielle |
@@ -27,5 +27,7 @@ Le module optionnel `references/variation-francophone.md` explore la langue seco
 Le principe transversal `references/langue-partagee-et-reemploi.md` (langue commune, citation, allusion, réemploi légitime) s'appuie sur D01, D06, D10 et D11 ; il ne crée pas de dimension.
 
 Le module `references/cohesion-progression-fr.md` approfondit D03 et D04 avec les références, les enchaînements, les relations entre idées et les structures de genre ; il croise D06, D07, D12 et D17. Il ne crée pas de dimension et ses cas restent à évaluer.
+
+Le module `references/synthese-paraphrase-fr.md` approfondit D01, D03, D06, D11 et D12 : sélection selon le mandat, attribution, confrontation, maintien des nuances et vérification bidirectionnelle. Les dix-sept cas associés restent à évaluer. Il ne crée pas de dimension.
 
 « Partielle » signifie : règles et exemples présents, efficacité non évaluée. Les axes de travail transversaux (profondeur de la pensée, pluralité des sentiments, richesse lexicale, rythme, implicite, prévisibilité et surprise pertinente, incarnation, singularité, intégrité et retenue) se répartissent dans ces dimensions sans en créer de nouvelles.

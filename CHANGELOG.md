@@ -1,6 +1,12 @@
 # Journal des versions
 
-## 0.5.0 (candidat)
+## 0.6.0 (candidat)
+
+- Module optionnel `references/synthese-paraphrase-fr.md` : résumé, paraphrase, synthèse multisource et condensation du texte de l'auteur. Les quatre R de National University, le guide de Turnitin, les guides universitaires francophones et les recherches sur le résumé motivent un parcours de compréhension, sélection, confrontation et contrôle. Aucun objectif de similarité.
+- Distinction entre texte intégral, extrait et résumé consultés ; conditions, attributions, désaccords, dépendances entre documents et voix préservés ; contrôle bidirectionnel adapté au mandat. Le registre d'erreurs est enrichi.
+- `evals/cas-synthese.md` : dix-sept cas fictifs non administrés. Aucun essai d'efficacité conduit ; aucune dimension ajoutée, base technique 0.3.2 et pilote B intégralement inchangés.
+
+## 0.5.0 (fusionnée)
 
 - Nouveau module optionnel `references/cohesion-progression-fr.md` : reprises et référents, progressions thématiques, rapports logiques, plan inversé, explicitation adaptée au lecteur, continuité à plusieurs échelles et liberté de construction selon le genre. Exemples originaux à faits constants.
 - D03 et D04 approfondies, routage à la demande, précisions scientifiques sur les liens causaux et les comparaisons ; registre d'erreurs complété. Aucune dimension ni règle du noyau ajoutée.

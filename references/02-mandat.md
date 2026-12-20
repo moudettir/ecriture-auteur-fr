@@ -4,7 +4,7 @@
 
 À remplir, ou à inférer de la demande :
 
-- Genre et opération : diagnostic, révision légère, révision approfondie, rédaction accompagnée, continuation, traduction.
+- Genre et opération : diagnostic, révision légère, révision approfondie, rédaction accompagnée, continuation, synthèse/paraphrase, traduction.
 - Langue, variété, registre ; lecteur, support, intention.
 - Matériaux et sources autorisés.
 - Éléments verrouillés : titres, structure imposée, passages validés, valeurs.
@@ -20,6 +20,7 @@ Un champ absent et non déterminant reçoit une décision prudente et réversibl
 - **Révision approfondie** : reprise des passages réellement faibles, dans les limites fixées.
 - **Rédaction accompagnée** : à partir des notes, sources et choix de l'auteur ; les choix de fond non tranchés lui sont soumis.
 - **Continuation** : reprise de la dynamique locale, sans réinitialiser problématique, vocabulaire, chronologie ou ton.
+- **Synthèse et paraphrase sourcée** : préciser si le mandat porte sur une seule source, la confrontation d'un dossier ou la condensation du texte de l'auteur ; longueur, destinataire, pièces réellement consultées et invariants. Voir `synthese-paraphrase-fr.md`.
 - **Traduction** : voir le module 05.
 
 ## Modes d'exécution

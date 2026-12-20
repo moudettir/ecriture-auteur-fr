@@ -12,9 +12,13 @@ Protocole autonome, droits et provenance, installation, route courte, contre-exe
 
 Langue partagée, citation et réemploi ; répertoire d'expressions et nuances affectives, cas d'essai hors pilote B. La qualité d'un texte se juge selon son genre et son propos, non d'après l'imprévisibilité ou la nouveauté des phrases.
 
-## Enrichissement du candidat 0.5.0
+## Enrichissement 0.5.0
 
 Cohésion et progression : reprises, relations fondées, critères de continuité et de rupture, structures selon le genre, quatorze cas fictifs à essayer hors pilote B. D03 et D04 approfondies ; les dix-sept dimensions restent inchangées.
+
+## Enrichissement du candidat 0.6.0
+
+Paraphrase depuis le sens, synthèse selon le mandat, comparaison raisonnée de sources, vérification dans les deux sens et dix-sept cas fictifs à essayer. Aucune dimension supplémentaire.
 
 ## Prochaines étapes
 
@@ -25,4 +29,4 @@ Cohésion et progression : reprises, relations fondées, critères de continuit�
 5. **Microcorpus.** Éditions à fixer, textes calmes, prose narrative, écrits scientifiques français ouverts.
 6. **Publication.** Licence MIT choisie et dépôt devenu public ; maintenir la revue des droits et de provenance avant les nouvelles versions.
 7. **Variation et langue seconde.** Module optionnel candidat, à évaluer avec des lecteurs francophones de plusieurs régions avant décision d’ajouter D18.
-8. **Autres angles morts.** Titres et résumés, synthèse/paraphrase sourcée, lisibilité, humour et conventions inclusives configurables. Les traiter dans les dimensions existantes avant d’en créer de nouvelles.
+8. **Autres angles morts.** Titres, résumés propres au genre, lisibilité, humour et conventions inclusives configurables. Les traiter dans les dimensions existantes avant d’en créer de nouvelles.

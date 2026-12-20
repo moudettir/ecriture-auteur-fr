@@ -1,4 +1,4 @@
-# 01. Noyau détaillé (V0.5)
+# 01. Noyau détaillé (V0.6)
 
 Ce fichier développe les principes de `SKILL.md`. Il dit ce qu'il faut faire et pourquoi. Le skill produit des textes en français ; il peut s'appuyer sur d'autres langues et littératures comme sources, jamais comme langue de sortie à valider.
 
@@ -41,6 +41,7 @@ Trois retours sont prévus : du brouillon à la carte, quand une idée ne tient 
 | Création à partir de la pensée et des éléments fournis | texte entier | ne fabriquer ni anecdote, ni donnée, ni souvenir |
 | Correction ponctuelle | mot, phrase | retenue ; aucune amélioration non demandée |
 | Révision structurelle | paragraphes, ordre | seulement sur mandat explicite |
+| Synthèse ou paraphrase sourcée | passage, question ou document | hiérarchiser selon le mandat, préserver portée, voix, conditions et citations ; `synthese-paraphrase-fr.md` |
 | Traduction vers le français | texte entier | sens, portée, registre, effets ; pertes signalées |
 | Adaptation orale | moments du discours | souffle, repères, reprises d'adresse |
 | Lecture critique | aucun changement | objections vérifiables, pas de note (`16-revue-contradictoire.md`) |
