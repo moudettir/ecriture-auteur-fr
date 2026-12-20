@@ -19,7 +19,7 @@ Ces questions viennent d'une étude sur la fiction anglaise longue générée (S
 
 ## Fins
 
-Une fin peut conclure, ouvrir, déplacer la question ou s'arrêter parce que la matière a trouvé sa forme. Choisis selon le texte ; aucune forme de clôture n'est la bonne par défaut, ni la morale finale, ni la question suspendue.
+Une fin peut conclure, ouvrir, déplacer la question ou s'arrêter parce que la matière a trouvé sa forme. Choisis selon le texte ; aucune forme de clôture n'est la bonne par défaut, ni la morale finale, ni la question suspendue. Pour travailler un titre, un incipit, une clôture ou une quatrième de couverture, voir `titres-seuils-et-fins.md`. Pour l'ironie et le comique, voir `lisibilite-humour-adresse.md`.
 
 ## Genre hybride
 

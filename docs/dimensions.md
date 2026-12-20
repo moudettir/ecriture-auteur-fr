@@ -1,10 +1,10 @@
 # Les dix-sept dimensions
 
-Carte adoptée pour la V0.4, conservée dans le candidat 0.6.0. Aucune note, aucun poids, aucun score agrégé ; l'activation dépend du mandat, du genre et du lecteur.
+Carte adoptée pour la V0.4, conservée dans le version 1.0.0. Aucune note, aucun poids, aucun score agrégé ; l'activation dépend du mandat, du genre et du lecteur.
 
-| Groupe | Dimension | Où dans le skill | Couverture 0.6.0 candidate |
+| Groupe | Dimension | Où dans le skill | Couverture documentaire 1.0.0 |
 | --- | --- | --- | --- |
-| Garde-fous toujours actifs | D01 Intégrité | `SKILL.md`, `13-integrite.md` | forte |
+| Garde-fous toujours actifs | D01 Intégrité | `SKILL.md`, `13-integrite.md` | garde-fous documentés |
 | | D02 Mandat et intention de l'auteur | `02-mandat.md`, `01-noyau.md` | partielle |
 | | D15 Retenue et non-régression | `01-noyau.md` (règle 11), cas R, B6 | partielle (pas de contrôle avant/après outillé) |
 | Choix selon le contexte | D03 Construction et profondeur de la pensée | `fiches/D03`, `cohesion-progression-fr.md` | partielle |
@@ -29,5 +29,7 @@ Le principe transversal `references/langue-partagee-et-reemploi.md` (langue comm
 Le module `references/cohesion-progression-fr.md` approfondit D03 et D04 avec les références, les enchaînements, les relations entre idées et les structures de genre ; il croise D06, D07, D12 et D17. Il ne crée pas de dimension et ses cas restent à évaluer.
 
 Le module `references/synthese-paraphrase-fr.md` approfondit D01, D03, D06, D11 et D12 : sélection selon le mandat, attribution, confrontation, maintien des nuances et vérification bidirectionnelle. Les dix-sept cas associés restent à évaluer. Il ne crée pas de dimension.
+
+Les modules `references/titres-seuils-et-fins.md` et `references/lisibilite-humour-adresse.md` couvrent le paratexte, les ouvertures et fins, les formats du genre, le lectorat et la nuance de l'adresse. Ils approfondissent D02, D03, D05, D06, D07, D10, D11, D12 et D17 ; aucun ajout de dimension ni nouveau score.
 
 « Partielle » signifie : règles et exemples présents, efficacité non évaluée. Les axes de travail transversaux (profondeur de la pensée, pluralité des sentiments, richesse lexicale, rythme, implicite, prévisibilité et surprise pertinente, incarnation, singularité, intégrité et retenue) se répartissent dans ces dimensions sans en créer de nouvelles.

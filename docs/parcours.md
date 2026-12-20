@@ -11,7 +11,7 @@ Le skill est né d'un travail contradictoire entre un auteur, ChatGPT et Claude,
 | Revue du pilote | 18 décembre 2026 | Revue de Claude : contamination par les préférences du compte, asymétrie entre conditions, cas de retenue, triades, règle de décision ; architecture à double référence ; références de voix antérieures à l’assistance IA ; cas Meirieu |
 | Dépôt | 18 décembre 2026 | Première version du skill (0.1.0) |
 
-Le dépôt démarre avec un historique neuf en V0.4.0 ; les versions décrites dans le CHANGELOG antérieures à ce dépôt ne sont pas des tags GitHub. Les assistants ont contribué à la conception et aux revues ; la responsabilité éditoriale reste humaine.
+La V1.0.0 clôt le développement initial public après les extensions langue partagée, cohésion, synthèse et paratexte/adresse. Le dépôt démarre avec un historique neuf en V0.4.0 ; les versions décrites dans le CHANGELOG antérieures à ce dépôt ne sont pas des tags GitHub. Les assistants ont contribué à la conception et aux revues ; la responsabilité éditoriale reste humaine.
 
 ## Choix structurants
 

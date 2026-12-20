@@ -1,14 +1,15 @@
 # Écriture d'auteur en français
 
-Skill pour agents d'IA compatibles avec le format SKILL.md (Claude et outils équivalents), consacré à l'écriture en français : textes scientifiques, littéraires, philosophiques, pédagogiques et oraux. Il aide à rédiger, réviser, diagnostiquer et traduire vers le français, en construisant la pensée et en préservant la voix de l'auteur et l'exactitude.
+Skill pour agents d'IA compatibles avec le format SKILL.md (Claude et outils équivalents), consacré à l'écriture en français : textes scientifiques, littéraires, philosophiques, pédagogiques et oraux. Il aide à rédiger, réviser, diagnostiquer, synthétiser, paraphraser avec attribution et traduire vers le français, en construisant la pensée et en préservant la voix de l'auteur et l'exactitude.
 
-Version 0.6.0 candidate. Fonctionnelle, non encore évaluée par une étude contrôlée ; elle progresse par l'usage et les retours. Les deux suites de tests mécaniques comptent 36 et 13 tests réussis lors de la recette de l'export ; elles ne démontrent pas la qualité rédactionnelle.
+**Version 1.0.0 — première version publique consolidée.** Le périmètre initial de rédaction française est constitué : 17 dimensions, 12 règles de noyau, ressources à charger selon le mandat, conventions et couche auteur séparées. Le projet entre en phase d'usage et de maintenance. Les 49 tests mécaniques contrôlent les scripts et outils d'évaluation ; aucune étude contrôlée de l'efficacité rédactionnelle du skill n'a encore été menée. Les cas fictifs et le pilote B restent disponibles pour la lecture humaine.
 
 ## Ce qui le distingue
 
 - **La pensée avant la phrase.** Quatre questions avant d'écrire, quatre niveaux de profondeur, signes de pensée creuse ; exemples à faits constants où seule l'organisation de la pensée change.
 - **Continuité du sens.** Cohésion des reprises, progression thématique, relations réellement fondées entre les phrases et construction du texte selon son genre, sans contraindre la prose à un modèle linéaire.
 - **Synthèse et paraphrase.** Comprendre, hiérarchiser, rapprocher les sources sans confondre leurs apports ; conserver les nuances et les attributions plutôt que changer artificiellement les mots.
+- **Titres, seuils, fins et adresse.** Écrire ou préserver une entrée, un résumé, une légende et une conclusion adaptés au genre ; lisibilité, ironie, humour et désignation selon le mandat.
 - **Des fiches par dimension**, chacune avec exemple réussi, version aplatie, contre-exemple et test humain : construction, mouvements, affect, voix, implicite, rythme, rhétorique, lexique et incarnation, situation d'énonciation, diversité.
 - **Fonction avant forme.** Antithèses, séries, reprises, questions : jugées à ce qu'elles font, pas à leur présence. Aucune liste de mots interdits comme critère de qualité.
 - **Comparaison à l'écriture humaine.** Textes de référence antérieurs à 2022, du même genre, plutôt que listes de « marques de l'IA ».
@@ -19,12 +20,12 @@ Version 0.6.0 candidate. Fonctionnelle, non encore évaluée par une étude cont
 
 ## Installation
 
-**Claude Code ou agent compatible Agent Skills.** Cloner le dépôt (avec accès GitHub si privé) dans le répertoire de compétences de l’agent. Pour Claude Code, par exemple :
+**Claude Code ou agent compatible Agent Skills.** Cloner le dépôt public dans le répertoire de compétences de l’agent. Pour Claude Code, par exemple :
 
 ```bash
 mkdir -p ~/.claude/skills
 git clone https://github.com/moudettir/ecriture-auteur-fr.git ~/.claude/skills/ecriture-auteur-fr
-# Pour une version candidate avant fusion, sélectionner sa branche ou son commit audité.
+# Pour reproduire la V1.0.0 à l'identique, sélectionner le commit correspondant dans CHANGELOG / l'historique GitHub.
 ```
 
 Pour d’autres agents, utiliser leur répertoire documenté et conserver le nom `ecriture-auteur-fr` et `SKILL.md` au premier niveau du dossier. Voir la [spécification Agent Skills](https://agentskills.io/specification). Les chemins de ressources sont relatifs au dossier du skill.
@@ -39,9 +40,17 @@ L’archive contient uniquement les fichiers suivis par le commit ; ne créer ce
 
 Importer via Plugins > Ajouter > Téléverser (ou Personnaliser > Compétences selon l’interface), selon le [guide officiel Claude](https://support.claude.com/fr/articles/12512180-utiliser-les-competences-dans-claude) et le [format d’archive](https://support.claude.com/fr/articles/12512198-comment-creer-des-competences-personnalisees). Vérifier que le skill apparaît activé. Ces étapes sont documentées, pas testées dans toutes les interfaces.
 
-**Chargement raisonné.** SKILL.md contient le noyau. Pour une correction ponctuelle, aucune autre fiche n’est nécessaire si le mandat est clair. Pour une révision approfondie, charger le module du genre et seulement les fiches utiles. Les dossiers `evals/`, `tests/` et `docs/` documentent l’évaluation, les tests et les sources ; ils ne sont pas à charger lors d’une rédaction ordinaire. Ne pas mesurer le coût en jetons à partir d’une conversion fixe des caractères ; relever le nombre réellement affiché par le modèle, s’il l’est. Python et les scripts sont facultatifs : la version technique 0.3.2 reste gelée pour la compatibilité des profils, indépendamment du contenu rédactionnel 0.6.0.
+**Chargement raisonné.** SKILL.md contient le noyau. Pour une correction ponctuelle, aucune autre fiche n’est nécessaire si le mandat est clair. Pour une révision approfondie, charger le module du genre et seulement les fiches utiles. Les dossiers `evals/`, `tests/` et `docs/` documentent l’évaluation, les tests et les sources ; ils ne sont pas à charger lors d’une rédaction ordinaire. Ne pas mesurer le coût en jetons à partir d’une conversion fixe des caractères ; relever le nombre réellement affiché par le modèle, s’il l’est. Python et les scripts sont facultatifs : la version technique 0.3.2 reste gelée pour la compatibilité des profils, indépendamment du contenu rédactionnel 1.0.0.
 
-## Exemple de demandes
+## Usage quotidien
+
+Activer le skill dans l'agent compatible. Indiquer le genre, le lecteur, le mandat et les éléments à ne pas modifier. Joindre uniquement les sources utiles et, si vous le souhaitez, des textes de référence dont vous pouvez autoriser l'usage ; ne pas publier ces textes dans le dépôt. Un seul message peut suffire :
+
+> Utilise ecriture-auteur-fr. Révise ce texte pour [lecteur et genre]. Préserve ma voix, mes données, les sources et les passages réussis. Modifie uniquement ce qui améliore effectivement le sens ou la forme ; signale à part les points de fond à arbitrer.
+
+La couche auteur privée est facultative et ne remplace pas le mandat de chaque texte. L'usage par simple copier-coller du seul noyau reste possible en mode dégradé, mais il ne charge pas les modules ni les outils du skill.
+
+## Exemples de demandes
 
 - « Corrige uniquement les accords dans ce paragraphe, sans déplacer les phrases. »
 - « Résume les apports et les désaccords de ces trois articles en 250 mots, sans ajouter de références ni renforcer les conclusions. »
@@ -52,7 +61,7 @@ Le skill n’est pas un outil de rédaction de code, d’évasion de détecteur 
 
 ## Contenu
 
-Voir `docs/architecture.md`. En bref : `SKILL.md`, `references/` (noyau, modules, fiches, répertoires lexicaux et expressions, langue partagée, variation francophone, cohésion et progression, synthèse et paraphrase, apports arabes), `conventions/`, `scripts/`, `evals/`, `docs/`.
+Voir `docs/architecture.md`. En bref : `SKILL.md`, `references/` (noyau, modules, fiches, répertoires lexicaux et expressions, langue partagée, variation francophone, cohésion et progression, synthèse et paraphrase, titres et seuils, lisibilité et adresse, apports arabes), `conventions/`, `scripts/`, `evals/`, `docs/`.
 
 ## Scripts (facultatifs)
 
@@ -74,7 +83,7 @@ python3 -m unittest discover tests
 cd evals/pilote-b && python3 -m unittest discover tests
 ```
 
-Les mesures sont des indices pour la lecture, jamais un verdict ni un score d'origine. Les quatorze cas de cohésion (`evals/cas-cohesion.md`) et les dix-sept cas de synthèse (`evals/cas-synthese.md`) sont des propositions de lecture et ne font pas partie des 49 tests mécaniques ni du pilote B.
+Les mesures sont des indices pour la lecture, jamais un verdict ni un score d'origine. Les 49 cas fictifs des trois extensions récentes (14 cohésion, 17 synthèse, 18 seuils/adresse) sont des propositions de lecture, distinctes des 49 tests mécaniques et du pilote B. Ils n'ont pas été administrés.
 
 ## Couche auteur
 

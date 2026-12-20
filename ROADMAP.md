@@ -1,32 +1,17 @@
-# Feuille de route
+# Feuille de route et maintenance
 
-## Fait (0.4.0)
+## Développement initial clôturé (1.0.0)
 
-Noyau en douze règles ; démarche récursive et modes de travail ; dix fiches opérationnelles ; répertoire lexical français ; apports de la rhétorique arabe ; incarnation et degré d'abstraction ; carte des dix-sept dimensions ; trois couches (noyau public, conventions, couche auteur privée) ; outils d'audit et de conventions (base 0.3.2) ; matériaux et outils du pilote B.
+Le projet dispose de son noyau en douze règles, de dix fiches opérationnelles et d'une carte de dix-sept dimensions. Il réunit les modules scientifiques, littéraires, philosophiques, professionnels, pédagogiques, oraux et de traduction vers le français ; répertoire lexical, expressions naturelles, affect, rhétoriques française et arabe, langue partagée, variation francophone, cohésion, synthèse, titres et seuils, lisibilité et adresse.
 
-## Corrections du candidat 0.4.1
+Les trois couches (noyau public, conventions, couche auteur privée), outils facultatifs et protocole B sont en place. La base technique 0.3.2 est préservée. Voir `CHANGELOG.md` pour les étapes de construction et `docs/dimensions.md` pour la couverture documentaire. Le dépôt est public sous licence MIT ; les droits des sources externes restent séparés.
 
-Protocole autonome, droits et provenance, installation, route courte, contre-exemples stylistiques et diversification.
+## Maintenance et recherche (non bloquantes pour l'usage)
 
-## Enrichissement du candidat 0.4.2
+1. **Usage réel.** Employez le skill sur des textes variés ; documentez ce qui mérite d'être conservé ou corrigé, selon le genre, le mandat, le modèle et le lecteur. La V1.0.0 est une référence de départ, pas un modèle de prose obligatoire.
+2. **Évaluation indépendante.** Le pilote B (24 sorties prévues) et les cas fictifs restent à administrer. Les 49 tests mécaniques vérifient les outils ; ils ne prouvent pas un progrès stylistique. Une évaluation contextualisée répond à une autre question qu'un essai contrôlé. Ne pas confondre les deux.
+3. **Microcorpus et lexique.** Consolider éditions, citations, diversité des voix contemporaines et francophones, apports arabes avec relecture qualifiée, et vocabulaire par usages vécus. Ne pas incorporer de corpus tiers sans droits compatibles.
+4. **Points méthodologiques.** Étudier la contamination stylistique, les retours humains, le contrôle avant/après des faits et modalités et l'accessibilité. Une éventuelle D18 reste à arbitrer : les contacts de langues sont couverts par le module facultatif, non par une dimension imposée.
+5. **Maintenance des versions.** Corriger les anomalies confirmées ; versionner les changements de consignes ; garder des matériaux de pilotage intacts et documenter les nouvelles expériences séparément.
 
-Langue partagée, citation et réemploi ; répertoire d'expressions et nuances affectives, cas d'essai hors pilote B. La qualité d'un texte se juge selon son genre et son propos, non d'après l'imprévisibilité ou la nouveauté des phrases.
-
-## Enrichissement 0.5.0
-
-Cohésion et progression : reprises, relations fondées, critères de continuité et de rupture, structures selon le genre, quatorze cas fictifs à essayer hors pilote B. D03 et D04 approfondies ; les dix-sept dimensions restent inchangées.
-
-## Enrichissement du candidat 0.6.0
-
-Paraphrase depuis le sens, synthèse selon le mandat, comparaison raisonnée de sources, vérification dans les deux sens et dix-sept cas fictifs à essayer. Aucune dimension supplémentaire.
-
-## Prochaines étapes
-
-1. **Usage réel.** Employer le skill sur des textes variés, consigner ce qui réussit et ce qui échoue, corriger par petites versions.
-2. **Pilote B.** Lot de 24 textes, exploratoire en usage contextualisé ou contrôlé selon l'opérateur disponible (`evals/pilote-b/`). Les résultats orientent les révisions, sans bloquer le développement.
-3. **Contrôle avant/après.** Outil qui compare source et révision : faits, chiffres, modalités, citations, voix.
-4. **Répertoire lexical.** Enrichissement par familles, avec exemples originaux et statut de validation.
-5. **Microcorpus.** Éditions à fixer, textes calmes, prose narrative, écrits scientifiques français ouverts.
-6. **Publication.** Licence MIT choisie et dépôt devenu public ; maintenir la revue des droits et de provenance avant les nouvelles versions.
-7. **Variation et langue seconde.** Module optionnel candidat, à évaluer avec des lecteurs francophones de plusieurs régions avant décision d’ajouter D18.
-8. **Autres angles morts.** Titres, résumés propres au genre, lisibilité, humour et conventions inclusives configurables. Les traiter dans les dimensions existantes avant d’en créer de nouvelles.
+Le développement ne reprend que si l'usage, une nouvelle étude pertinente ou une contribution motive une modification identifiable. Ne pas multiplier les règles ni les versions pour elles-mêmes. Les limites documentées ne sont pas des validations différées promises.

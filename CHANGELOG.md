@@ -1,6 +1,16 @@
 # Journal des versions
 
-## 0.6.0 (candidat)
+## 1.0.0 (20 décembre 2026)
+
+Première version publique consolidée du projet ; clôture de son développement initial, non de la recherche et de l'évaluation.
+
+- Titres, seuils, résumés, mots-clés, légendes et fins adaptés au genre (`references/titres-seuils-et-fins.md`).
+- Lisibilité et accessibilité textuelle, humour, ironie, nuance affective et conventions de désignation des personnes (`references/lisibilite-humour-adresse.md`). Aucune forme d'écriture inclusive ou stylistique imposée à toutes les francophonies.
+- Dix-huit cas fictifs nouveaux, non administrés ; ils rejoignent les 14 cas de cohésion et 17 cas de synthèse, hors pilote B.
+- Deux articles francophones de consultation antérieurs à 2022, avec liens et statut de licence déclaré ; précisions de provenance sur Pascal, Montaigne et une piste séculière d'iltifat. Aucune reproduction d'article.
+- Documentation d'usage et de maintenance consolidée ; noyau en 12 règles, 17 dimensions et trois couches conservés. Base technique 0.3.2 et pilote B inchangés. Aucune efficacité rédactionnelle contrôlée annoncée.
+
+## 0.6.0 (fusionnée)
 
 - Module optionnel `references/synthese-paraphrase-fr.md` : résumé, paraphrase, synthèse multisource et condensation du texte de l'auteur. Les quatre R de National University, le guide de Turnitin, les guides universitaires francophones et les recherches sur le résumé motivent un parcours de compréhension, sélection, confrontation et contrôle. Aucun objectif de similarité.
 - Distinction entre texte intégral, extrait et résumé consultés ; conditions, attributions, désaccords, dépendances entre documents et voix préservés ; contrôle bidirectionnel adapté au mandat. Le registre d'erreurs est enrichi.

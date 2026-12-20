@@ -22,7 +22,7 @@ Le skill produit du français. La littérature arabe y entre comme source d'enri
 | الالتفات (changement de personne) | exemple d'école : la Fatiha passe de la troisième personne à l'adresse directe | rapprochement soudain du destinataire | passage du « il » au « vous » ou au « tu », à doser |
 | حسن التخلص | transition réussie entre deux mouvements d'une qasida | changer de thème sans rupture sensible | transition portée par la matière (D04) |
 
-La Fatiha est citée comme objet de savoir rhétorique, pas comme style à imiter. Un exemple séculier de الالتفات, vérifié par un arabophone, reste à ajouter.
+La Fatiha est citée comme objet de savoir rhétorique, pas comme style à imiter. Une piste séculière documentée est la discussion des vers d'Imru' al-Qays par Ibn Kamal Pacha dans *Talwīn al-khiṭāb* ([transcription de l'édition d'étude, p. 65](https://usul.ai/ar/t/talwin-khitab/65), Université islamique de Médine, vol. 33, no 113, 1421 H) : elle examine les changements entre parole à la première personne, adresse et troisième personne, avec un désaccord sur leur définition. L'analyse et l'édition primaire restent à relire par un spécialiste arabophone ; le dépôt ne reproduit pas les vers de cette édition. En français, le passage d'un récit à une adresse directe peut éclairer le procédé, sans établir une équivalence stricte.
 
 ## 3. Répétition : quatre types à distinguer
 
