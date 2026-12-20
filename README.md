@@ -2,7 +2,7 @@
 
 Skill pour agents d'IA compatibles avec le format SKILL.md (Claude et outils équivalents), consacré à l'écriture en français : textes scientifiques, littéraires, philosophiques, pédagogiques et oraux. Il aide à rédiger, réviser, diagnostiquer et traduire vers le français, en construisant la pensée et en préservant la voix de l'auteur et l'exactitude.
 
-Version 0.4.0. Fonctionnelle, non encore évaluée par une étude contrôlée ; elle progresse par l'usage et les retours. Les deux suites de tests mécaniques comptent 36 et 13 tests réussis lors de la recette de l'export ; elles ne démontrent pas la qualité rédactionnelle.
+Version 0.4.2 candidate consolidée. Fonctionnelle, non encore évaluée par une étude contrôlée ; elle progresse par l'usage et les retours. Les deux suites de tests mécaniques comptent 36 et 13 tests réussis lors de la recette de l'export ; elles ne démontrent pas la qualité rédactionnelle.
 
 ## Ce qui le distingue
 
@@ -12,15 +12,44 @@ Version 0.4.0. Fonctionnelle, non encore évaluée par une étude contrôlée ; 
 - **Comparaison à l'écriture humaine.** Textes de référence antérieurs à 2022, du même genre, plutôt que listes de « marques de l'IA ».
 - **Littératures française et arabe comme sources.** Procédés de la tradition française et de la بلاغة arabe, avec leurs pistes en français, sans calque.
 - **Intégrité et retenue.** Rien d'inventé, aucune modalité renforcée, aucune correction sans raison nommable ; aucune faute introduite, aucune visée anti-détecteur.
+- **Langue partagée.** Préserver les collocations et routines utiles, distinguer la convergence naturelle, la citation et l'emprunt attribuable ; expressions françaises par intention et registre, avec nuances affectives et situations.
 - **Trois couches.** Noyau public, conventions institutionnelles configurables, couche auteur privée hors dépôt.
 
 ## Installation
 
-Copier le dossier dans le répertoire de skills de l'agent (par exemple `~/.claude/skills/ecriture-auteur-fr/`). Le skill se charge quand une tâche d'écriture en français le justifie ; `SKILL.md` indique quels fichiers lire selon le mandat.
+**Claude Code ou agent compatible Agent Skills.** Cloner le dépôt (avec accès GitHub si privé) dans le répertoire de compétences de l’agent. Pour Claude Code, par exemple :
+
+```bash
+mkdir -p ~/.claude/skills
+git clone https://github.com/moudettir/ecriture-auteur-fr.git ~/.claude/skills/ecriture-auteur-fr
+# Pour une version candidate avant fusion, sélectionner sa branche ou son commit audité.
+```
+
+Pour d’autres agents, utiliser leur répertoire documenté et conserver le nom `ecriture-auteur-fr` et `SKILL.md` au premier niveau du dossier. Voir la [spécification Agent Skills](https://agentskills.io/specification). Les chemins de ressources sont relatifs au dossier du skill.
+
+**Claude web/Desktop.** Créer un ZIP contenant le dossier `ecriture-auteur-fr/` avec `SKILL.md` immédiatement à l’intérieur ; ne pas inclure `.git` ou une couche privée. Depuis le clone propre, après vérification du commit sélectionné :
+
+```bash
+git archive --format=zip --prefix=ecriture-auteur-fr/ -o ../ecriture-auteur-fr.zip HEAD
+```
+
+L’archive contient uniquement les fichiers suivis par le commit ; ne créer cet export qu’à partir d’un commit audité et ne jamais y ajouter une couche privée.
+
+Importer via Plugins > Ajouter > Téléverser (ou Personnaliser > Compétences selon l’interface), selon le [guide officiel Claude](https://support.claude.com/fr/articles/12512180-utiliser-les-competences-dans-claude) et le [format d’archive](https://support.claude.com/fr/articles/12512198-comment-creer-des-competences-personnalisees). Vérifier que le skill apparaît activé. Ces étapes sont documentées, pas testées dans toutes les interfaces.
+
+**Chargement raisonné.** SKILL.md contient le noyau. Pour une correction ponctuelle, aucune autre fiche n’est nécessaire si le mandat est clair. Pour une révision approfondie, charger le module du genre et seulement les fiches utiles. Les dossiers `evals/`, `tests/` et `docs/` documentent l’évaluation, les tests et les sources ; ils ne sont pas à charger lors d’une rédaction ordinaire. Ne pas mesurer le coût en jetons à partir d’une conversion fixe des caractères ; relever le nombre réellement affiché par le modèle, s’il l’est. Python et les scripts sont facultatifs : la version technique 0.3.2 reste gelée pour la compatibilité des profils, indépendamment du contenu rédactionnel 0.4.2.
+
+## Exemple de demandes
+
+- « Corrige uniquement les accords dans ce paragraphe, sans déplacer les phrases. »
+- « Révise mon texte destiné au grand public : plus clair, sans modifier les faits ni mes exemples. »
+- « Écris une scène fictive vive à partir de ce dossier. Le registre peut être ample si la scène l’exige. »
+
+Le skill n’est pas un outil de rédaction de code, d’évasion de détecteur ou de production dans une autre langue que le français.
 
 ## Contenu
 
-Voir `docs/architecture.md`. En bref : `SKILL.md`, `references/` (noyau, modules, fiches, répertoire lexical, apports arabes), `conventions/`, `scripts/`, `evals/`, `docs/`.
+Voir `docs/architecture.md`. En bref : `SKILL.md`, `references/` (noyau, modules, fiches, répertoires lexicaux et expressions, langue partagée, variation francophone, apports arabes), `conventions/`, `scripts/`, `evals/`, `docs/`.
 
 ## Scripts (facultatifs)
 

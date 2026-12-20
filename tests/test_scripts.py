@@ -102,8 +102,8 @@ class TestMesures(unittest.TestCase):
             self.assertIn("seuil", autre_seuil.stderr)
 
 
-class TestAnomaliesE007bis(unittest.TestCase):
-    """Anomalies A05 signalées par ChatGPT (E007 bis), reproduites puis corrigées en 0.3.0."""
+class TestCorrectionsV030(unittest.TestCase):
+    """Régressions reproduites puis corrigées en 0.3.0."""
 
     def lire(self, nom):
         return (RACINE / "tests" / "echantillons" / nom).read_text(encoding="utf-8")
@@ -182,8 +182,8 @@ class TestAnomaliesE007bis(unittest.TestCase):
         self.assertIn("implication", r.stdout)
 
 
-class TestAnomaliesE009(unittest.TestCase):
-    """Anomalies A09-01 à A09-07 signalées par ChatGPT (E009), reproduites puis corrigées en 0.3.1."""
+class TestCorrectionsV031(unittest.TestCase):
+    """Régressions reproduites puis corrigées en 0.3.1."""
 
     def profil(self, d, fichiers, man, *extra):
         prof = Path(d) / "p.json"
@@ -301,8 +301,8 @@ class TestConventions(unittest.TestCase):
 
 
 
-class TestResidusE011(unittest.TestCase):
-    """Résidus B11-01 à B11-04 signalés par ChatGPT (E011), reproduits puis corrigés en 0.3.2."""
+class TestCorrectionsV032(unittest.TestCase):
+    """Régressions reproduites puis corrigées en 0.3.2."""
 
     def test_b11_01_profil_ancien_refuse(self):
         import audit_fr

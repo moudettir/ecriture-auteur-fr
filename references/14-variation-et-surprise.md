@@ -24,7 +24,7 @@ Les mesures lexicales s'appuient sur la bibliothèque `wordfreq` (facultative) :
 
 ## Leviers d'écriture
 
-1. **Spécificité.** La surprise la plus sûre vient du réel : un lieu, une date, un geste, une donnée, un nom, une citation exacte. Un texte nourri de matériaux précis cesse d'être prévisible sans artifice. C'est pourquoi la qualité des matériaux fournis par l'auteur compte plus que toute consigne de style.
+1. **Spécificité.** Un matériau réel peut susciter une surprise pertinente : un lieu, une date, un geste, une donnée, un nom, une citation exacte. La précision n'est pas une garantie d'imprévisibilité ; ne rien inventer pour produire cet effet. C'est pourquoi la qualité des matériaux fournis par l'auteur compte plus que toute consigne de style.
 2. **Le mot juste, puis le mot vivant.** Chercher d'abord le terme exact ; entre deux termes exacts, préférer celui que le lecteur n'attendait pas, s'il reste naturel dans le genre.
 3. **Rythme porté par la pensée.** La longueur d'une phrase suit ce qu'elle tient. Une suite de phrases de même longueur signale une pensée qui n'avance pas.
 4. **Attaques différentes.** Varier l'entrée de la phrase selon sa fonction, sans systématisme.
@@ -32,6 +32,8 @@ Les mesures lexicales s'appuient sur la bibliothèque `wordfreq` (facultative) :
 6. **Instabilité féconde.** Deux versions d'un même passage ne doivent pas se ressembler mot pour mot. Pour un passage important : produire deux ou trois variantes réellement différentes, et laisser l'auteur choisir ou combiner. Le pilote mesure cette diversité entre répétitions (`evals/grille.md`).
 
 ## Lecture des mesures
+
+- Une surprise lexicale basse n'est pas un défaut en soi : les locutions, collocations, termes et formules de genre sont prévisibles parce qu'ils sont partagés. Les remplacer pour faire monter la surprise produit une synonymie forcée (`langue-partagee-et-reemploi.md`).
 
 - Un écart au profil humain du genre est une question, pas une faute.
 - Une surprise lexicale très au-dessus du profil peut signaler la préciosité : le mot rare doit rester exact.

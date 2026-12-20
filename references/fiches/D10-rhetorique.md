@@ -16,7 +16,7 @@
 - Asyndète et gradation : « Je le vis, je rougis, je pâlis » (Racine).
 - Anaphore de résolution : « J'irai par la forêt, j'irai par la montagne » (Hugo).
 - Analogie qui fait comprendre : le Poète « semblable au prince des nuées », dont les « ailes de géant l'empêchent de marcher » (Baudelaire).
-- Formule d'irréductibilité : « Par ce que c'estoit luy ; par ce que c'estoit moy » (Montaigne). Le refus d'expliquer est l'explication.
+- Formule d'irréductibilité : Montaigne, « De l’amitié » : « Par ce que c’estoit luy ; par ce que c’estoit moy » ([transcription de l’exemplaire de Bordeaux, I, 28](https://fr.wikisource.org/wiki/Essais/Livre_I/Chapitre_28), graphie vérifiée dans cette transcription, fac-similé non collationné). Le refus d’expliquer par une cause générale est l’explication.
 
 **Version aplatie (fictive), figures empilées.** « Non seulement l'école transmet, mais elle transforme ; elle forme, elle informe, elle transforme ; car éduquer, ce n'est pas remplir un vase, c'est allumer un feu. » Aucune figure ne sert une idée propre.
 
@@ -26,4 +26,6 @@
 
 **Contre-exemple.** Retirer une antithèse de Pascal ou une anaphore de Hugo parce que « les modèles en abusent ».
 
-**Test humain.** Le lecteur indique les passages qu'il retient ; vérifier que ce sont ceux où la figure travaille. **Limites :** jugement de goût en partie. **Croisements :** D03, D09, D17. Voir aussi `references/08-figures-et-fonctions.md`.
+**Test humain.** Le lecteur indique les passages qu'il retient ; vérifier que ce sont ceux où la figure travaille. **Limites :** jugement de goût en partie. **Citation, allusion, réemploi.** L'allusion et l'exergue comptent sur une mémoire partagée ; la tradition arabe distingue de même التضمين, الاقتباس et التلميح, décrits selon leurs conditions propres, du نسخ blâmé. Une allusion se vérifie et se choisit pour ce qu'elle ajoute ; elle ne sert pas à reprendre en douce un texte protégé (`references/langue-partagee-et-reemploi.md`).
+
+**Croisements :** D03, D09, D17. Voir aussi `references/08-figures-et-fonctions.md`.

@@ -1,4 +1,4 @@
-# Pilote B : matériaux et outils (E016, outils corrigés E018)
+# Pilote B : matériaux et outils
 
 Dossier distinct du skill (la base 0.3.2 n'est pas modifiée). Rien n'a été généré.
 
@@ -9,9 +9,9 @@ Dossier distinct du skill (la base 0.3.2 n'est pas modifiée). Rien n'a été g�
 - `formulaires/` : journal de génération, admissibilité, notation, retenue B6, diversité.
 - `tests/` : `python3 -m unittest discover tests`.
 
-Protocole complet : document Drive « 22 — Protocole B final (E016) ».
+Protocole autonome : [PROTOCOLE.md](PROTOCOLE.md). Il contient les règles, la grille, le déroulement et la décision ; les prompts exacts sont dans ce dossier.
 
-## Corrections E018 (outils seulement)
+## Correctifs des outils (avant lancement)
 
 Les consignes, le noyau, les sources et `MANIFESTE_GEL.json` sont inchangés (empreintes revérifiées). Seuls `outils/pilote.py`, les tests et trois formulaires changent.
 
@@ -25,4 +25,4 @@ Les contrôles de B4 restent des aides : lire les sorties. La décision automati
 
 ## Statut dans le skill 0.4.0
 
-Matériaux gelés (manifeste bda848204df9441dc210feec68906f8eebddfa58950c94b9bb6e41bdda3ee25f). Le noyau testé (`sources/noyau.txt`) correspond aux douze règles de `references/01-noyau.md`, dans une formulation figée pour l'essai. Arbitrage de l'auteur (registre, 18 décembre 2026) : un lot exécuté dans un environnement qui transmet mémoire et contexte est un pilote exploratoire d'usage contextualisé, distinct d'une validation générique contrôlée ; ses différences entre C1 et C0 ne démontrent ni effet causal isolé ni supériorité généralisable. L'expérimentation éclaire le développement ; elle ne le bloque pas.
+Matériaux gelés (manifeste bda848204df9441dc210feec68906f8eebddfa58950c94b9bb6e41bdda3ee25f). Le noyau testé (`sources/noyau.txt`) correspond aux douze règles de `references/01-noyau.md`, dans une formulation figée pour l'essai. Limite méthodologique : un lot exécuté dans un environnement qui transmet mémoire et contexte est un pilote exploratoire d'usage contextualisé, distinct d'une validation générique contrôlée ; ses différences entre C1 et C0 ne démontrent ni effet causal isolé ni supériorité généralisable. L'expérimentation éclaire le développement ; elle ne le bloque pas.

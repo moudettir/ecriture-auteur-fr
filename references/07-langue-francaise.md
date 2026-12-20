@@ -6,7 +6,7 @@
 - Guillemets français « » ; guillemets anglais seulement à l'intérieur d'une citation.
 - Apostrophe typographique ’ ou droite ', mais une seule forme dans tout le document.
 - Virgule décimale dans le texte courant ; les notations statistiques suivent la norme imposée par la revue (APA : point décimal et zéro initial omis pour p).
-- Ne jamais ouvrir une phrase par un chiffre : écrire le nombre en lettres ou reformuler.
+- Si le genre ou la convention l’exige, éviter un chiffre en ouverture de phrase : écrire le nombre en lettres ou reformuler sans modifier la donnée. Ce n’est pas une faute universelle.
 - Sigle développé à sa première occurrence dans le document.
 
 ## Phraséologie scientifique
