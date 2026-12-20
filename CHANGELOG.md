@@ -1,5 +1,12 @@
 # Journal des versions
 
+## Candidat de maintenance (non publié)
+
+- Mise en œuvre de D1 : diagnostic localisé, choix du grain, comparaison des faits et relations, arbitrage de chaque changement important. Aucun ajout au noyau.
+- Quatre cas de lecture contextualisée et formulaire de retour, indépendants du pilote B.
+- Études comparatives sur la reformulation et la classification de provenance ajoutées aux sources ; aucun score de détecteur ne guide le skill.
+- La base technique, le protocole B et ses empreintes restent inchangés. Aucun essai d’efficacité contrôlé réalisé.
+
 ## 1.0.0 (20 décembre 2026)
 
 Première version publique consolidée du projet ; clôture de son développement initial, non de la recherche et de l'évaluation.

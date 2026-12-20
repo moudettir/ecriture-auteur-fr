@@ -8,7 +8,7 @@ Les trois couches (noyau public, conventions, couche auteur privée), outils fac
 
 ## Maintenance et recherche (non bloquantes pour l'usage)
 
-1. **Usage réel.** Employez le skill sur des textes variés ; documentez ce qui mérite d'être conservé ou corrigé, selon le genre, le mandat, le modèle et le lecteur. La V1.0.0 est une référence de départ, pas un modèle de prose obligatoire.
+1. **Usage réel.** Employez le skill sur des textes variés ; documentez ce qui mérite d'être conservé ou corrigé, selon le genre, le mandat, le modèle et le lecteur. La V1.0.0 est une référence de départ, pas un modèle de prose obligatoire. Voir le candidat de retour d'usage dans `evals/cas-execution.md` ; il vise l'application de D1, sans ajouter de dimension.
 2. **Évaluation indépendante.** Le pilote B (24 sorties prévues) et les cas fictifs restent à administrer. Les 49 tests mécaniques vérifient les outils ; ils ne prouvent pas un progrès stylistique. Une évaluation contextualisée répond à une autre question qu'un essai contrôlé. Ne pas confondre les deux.
 3. **Microcorpus et lexique.** Consolider éditions, citations, diversité des voix contemporaines et francophones, apports arabes avec relecture qualifiée, et vocabulaire par usages vécus. Ne pas incorporer de corpus tiers sans droits compatibles.
 4. **Points méthodologiques.** Étudier la contamination stylistique, les retours humains, le contrôle avant/après des faits et modalités et l'accessibilité. Une éventuelle D18 reste à arbitrer : les contacts de langues sont couverts par le module facultatif, non par une dimension imposée.
