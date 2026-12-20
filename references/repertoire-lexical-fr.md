@@ -2,6 +2,8 @@
 
 Ressource de consultation pour la fiche D11. Le mot juste, pas le mot rare. Les séries ci-dessous ne sont pas des listes de synonymes interchangeables : le bon choix dépend de l'objet et du degré réellement attesté. Commencer par le mot qui vient naturellement ; ne chercher une autre expression que si un sens est perdu, si le registre détonne ou si une répétition gêne. Ne jamais charger tout le répertoire : choisir les quelques familles utiles à la tâche, sans quota de mots.
 
+Pour les locutions, formules sociales et routines de genre, voir `expressions-naturelles-fr.md` ; pour la limite entre langue commune et emprunt, `langue-partagee-et-reemploi.md`.
+
 Le registre suit la situation (D17). Courant ne veut pas dire familier ; soutenu ne veut pas dire ampoulé ; scientifique ne veut pas dire abstrait. Une préférence lexicale personnelle reste dans la couche auteur.
 
 Statut : répertoire candidat, exemples originaux et fictifs, non encore validés par des lecteurs. Ressource élaborée pour le référentiel D11 (18 décembre 2026).

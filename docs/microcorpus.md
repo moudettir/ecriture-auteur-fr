@@ -17,6 +17,9 @@ Manifeste de consultation, pas un corpus constitué : aucun texte n'est copié d
 | FR-E3 | George Sand, *Histoire de ma vie* (1855), début de la première partie | [Gerhard, Leipzig, 1855, ch. I](https://fr.wikisource.org/wiki/Histoire_de_ma_vie_(Sand,_édition_Gerhard)/1/01) | D03, D06, D08 | délimiter le passage ; voix autobiographique et construction argumentée | Original ancien, durée générale normalement échue ; édition/droits annexes à vérifier. |
 | FR-L1 | Madame de Sévigné, lettre du 6 février 1671 | [Hachette, 1862, tome II, lettre 131](https://fr.wikisource.org/wiki/Lettre_131,_1671_(Sévigné)) | D05, D17 | délimiter l’adresse et les mouvements du récit | Original ancien, durée générale normalement échue ; édition/droits annexes à vérifier. |
 | FR-P4 | Marceline Desbordes-Valmore, « Les Séparés » | [Lemerre, 1886, p. 348–349](https://fr.wikisource.org/wiki/Les_Séparés) | D05, D09, D10 | répétition, adresse directe et affect explicite | Original ancien, durée générale normalement échue ; édition/droits annexes à vérifier. |
+| FR-E4 | Montaigne, *Essais*, I, 26, « De l'institution des enfans », passage des abeilles | [Wikisource, livre I, chap. 26](https://fr.wikisource.org/wiki/Essais/Livre_I/Chapitre_26) | langue partagée, D10 | graphie et page de l'exemplaire de Bordeaux à contrôler avant citation diplomatique | Original ancien, durée générale normalement échue ; édition/droits annexes à vérifier. |
+| FR-E5 | La Bruyère, *Les Caractères*, « Des ouvrages de l'esprit », remarque 1 (« Tout est dit… ») et remarque sur l'expression « la plus simple, la plus naturelle » | Wikisource ; édition OBVIL 1694 | langue partagée, D11 | variante « qu'il y a des hommes, et qui pensent » ou « des hommes qui pensent » selon les éditions ; numéro de la seconde remarque | Original ancien, durée générale normalement échue ; édition/droits annexes à vérifier. |
+| FR-E6 | Pascal, *Pensées*, fragment « Qu'on ne dise pas que je n'ai rien dit de nouveau » | à fixer (penseesdepascal.fr) | langue partagée, D03 | numéros Lafuma, Brunschvicg, Sellier à vérifier | Original ancien, durée générale normalement échue ; édition/droits annexes à vérifier. |
 
 ## Arabe (source d'enrichissement)
 
@@ -31,6 +34,8 @@ Manifeste de consultation, pas un corpus constitué : aucun texte n'est copié d
 | AR-E3 | al-Jahiz, البخلاء, introduction | notice d'édition (Fawzi Atwi), texte non établi | D03, D04, D06 | statut : piste | Original ancien, durée générale normalement échue ; édition/droits annexes à vérifier. |
 | AR-N1 | Gibran, دمعة وابتسامة (1914) | Wikisource arabe (1914) ; Hindawi 2011, domaine public | D05, D09, D17 | texte bref à choisir | Original ancien, durée générale normalement échue ; édition/droits annexes à vérifier. |
 | AR-N2 | Ibn Battuta et Ibn Juzayy, رحلة ابن بطوطة, retour au Maroc | Hindawi, PDF 30615370, p. 486 | D04, D17 | droits de l'édition, bornes | Original ancien, durée générale normalement échue ; édition/droits annexes à vérifier. |
+
+| AR-T1 | al-Khatib al-Qazwini, الإيضاح في علوم البلاغة, chapitre final sur السرقات الشعرية | [notice Shamela](https://shamela.ws/book/7380) ; édition imprimée à fixer | langue partagée, D10 | édition, page ; rien n'est reproduit au-delà d'une courte expression | Original ancien (m. 1339), durée générale normalement échue ; édition/droits annexes à vérifier. |
 
 ## Pistes non encore établies
 

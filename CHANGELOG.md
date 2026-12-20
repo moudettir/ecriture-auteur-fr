@@ -1,5 +1,13 @@
 # Journal des versions
 
+## 0.4.2 (candidat, au-dessus de 0.4.1)
+
+- Principe transversal `references/langue-partagee-et-reemploi.md` : langue commune, routines de genre, convergence, citation, allusion, paraphrase attribuée, réemploi de ses propres textes ; asymétrie propre à un assistant (mémorisation) ; traditions française (Montaigne, La Bruyère, Pascal, Genette) et arabe (السرقات الشعرية, التضمين, الاقتباس, التلميح).
+- Répertoire `references/expressions-naturelles-fr.md` : locutions et formules par intentions, sentiments, situations et registres, avec conditions d'abstention.
+- Renvois dans `SKILL.md` (règle 8, étape Langue), `13-integrite.md`, D06, D10, D11, `14-variation-et-surprise.md`, `repertoire-lexical-fr.md`.
+- `evals/cas-reemploi.md` : douze cas hors pilote B. Sources et microcorpus complétés.
+- Aucune dimension ajoutée ; scripts et pilote B inchangés ; aucune évaluation menée.
+
 ## 0.4.1 (candidat)
 
 - Protocole B autonome, sans modifier ses matériaux gelés.

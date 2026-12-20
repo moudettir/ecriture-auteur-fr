@@ -24,4 +24,6 @@ Carte adoptée pour la V0.4 (inchangée dans le candidat 0.4.1). Aucune note, au
 
 Le module optionnel `references/variation-francophone.md` explore la langue seconde et la variation francophone sous D11/D12/D13. Une éventuelle D18 est à arbitrer après lecture et essai ; elle n’est pas comptée ici.
 
+Le principe transversal `references/langue-partagee-et-reemploi.md` (langue commune, citation, allusion, réemploi légitime) s'appuie sur D01, D06, D10 et D11 ; il ne crée pas de dimension.
+
 « Partielle » signifie : règles et exemples présents, efficacité non évaluée. Les axes de travail transversaux (profondeur de la pensée, pluralité des sentiments, richesse lexicale, rythme, implicite, prévisibilité et surprise pertinente, incarnation, singularité, intégrité et retenue) se répartissent dans ces dimensions sans en créer de nouvelles.

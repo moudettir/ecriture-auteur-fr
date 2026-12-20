@@ -14,4 +14,4 @@
 
 **Contre-exemple.** Un texte littéraire peut volontairement brouiller les voix (style indirect libre) : « clarifier » qui parle détruirait l'effet.
 
-**Test humain.** Le lecteur attribue chaque affirmation à sa source ; vérification contre les références. **Limites :** la frontière entre accepter et assumer un point de vue est discutée. **Croisements :** D01 (D06 devient un garde-fou dès qu'une attribution, une modalité ou une citation risque de changer), D07, D13.
+**Test humain.** Le lecteur attribue chaque affirmation à sa source ; vérification contre les références. **Limites :** la frontière entre accepter et assumer un point de vue est discutée. **Citation et réemploi :** une source reformulée garde son attribution ; une citation reste exacte ; la langue commune n'a pas d'auteur à citer (`references/langue-partagee-et-reemploi.md`). **Croisements :** D01 (D06 devient un garde-fou dès qu'une attribution, une modalité ou une citation risque de changer), D07, D13.

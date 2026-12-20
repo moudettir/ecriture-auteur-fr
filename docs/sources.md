@@ -90,3 +90,23 @@ Statut indiqué entre crochets : [E] étude empirique, [T] théorie, [R] traditi
 - El Houdna, B. (2015). Les interférences linguistiques entre le français et l’arabe marocain dans les productions écrites d’élèves du Baccalauréat. *Langues, Cultures et Sociétés*, 1(1), 30–44. https://doi.org/10.48384/IMIST.PRSM/lcs-v1i1.3222 (résumé consulté ; population scolaire).
 - Lahrouchi, M. Arabe marocain : grammaire. LGMEF, CNRS et Université Paris 8. https://lgidf.cnrs.fr/node/8 (ressource contrastive).
 - Organisation internationale de la Francophonie. Diversité linguistique. https://www.francophonie.org/diversite-linguistique-79 (cadre institutionnel).
+
+## Langue partagée, citation et réemploi (candidat E026)
+
+- [E] Tomasello, M. (2000). First steps toward a usage-based theory of language acquisition. *Cognitive Linguistics*, 11(1-2), 61-82. (acquisition par l'usage ; enfants, surtout anglais)
+- [E] Bannard, C. et Lieven, E. (2012). Formulaic language in L1 acquisition. *Annual Review of Applied Linguistics*, 32, 3-16.
+- [E] Erman, B. et Warren, B. (2000). The idiom principle and the open choice principle. *Text*, 20(1), 29-62. (anglais ; environ 52 % de séquences préfabriquées à l'écrit, 59 % à l'oral, selon leurs critères)
+- [E] Conklin, K. et Schmitt, N. (2012). The processing of formulaic language. *Annual Review of Applied Linguistics*, 32, 45-61.
+- [T] Sinclair, J. (1991). *Corpus, Concordance, Collocation*. Oxford University Press (principe idiomatique et principe de libre choix).
+- [E] Ji, Y. et Tutin, A. (2019). Les routines métalinguistiques dans les écrits scientifiques en français. *Studii de lingvistică*, 9(2). https://studiidelingvistica.uoradea.ro/docs/9-2-2019/pdf-uri/JiTutin.pdf
+- [E] Tutin, A., Ji, Y. et Kraif, O. (2022). Repérage et analyse des routines sémantico-rhétoriques dans le discours scientifique. *Langages*, 225, 81-95. (routines comme marque d'appartenance à une communauté de discours)
+- [R] Scientext (LIDILEM, Université Grenoble Alpes ; projet ANR 2007-2010) : écrits scientifiques français et anglais, environ 4,5 millions de mots annoncés, interrogeable avec ScienQuest (Falaise, Tutin et Kraif, 2011, *TAL*, 52(3)). https://lidilem.univ-grenoble-alpes.fr/ressources/corpus/scientext ; https://lidilem.univ-grenoble-alpes.fr/ressources/plateformes/scienquest. Licence de redistribution non indiquée sur ces pages (consultées le 20 décembre 2026) ; disponibilité en ligne de ScienQuest non vérifiée. Consultation et description seulement.
+- [E] Cabanac, G., Labbé, C. et Magazinov, A. (2021). Tortured phrases: a dubious writing style emerging in science. arXiv:2107.06751. (synonymie mécanique de termes établis dans des articles publiés)
+- [E] Carlini, N. et al. (2023). Quantifying memorization across neural language models. ICLR. arXiv:2202.07646. (restitution mot pour mot de données d'entraînement)
+- [T] Howard, R. M. (1995). Plagiarisms, authorships, and the academic death penalty. *College English*, 57(7), 788-806. (le « patchwriting » comme étape d'apprentissage, distinct de la fraude)
+- [T] Genette, G. (1982). *Palimpsestes*. Seuil (citation, plagiat, allusion).
+- [T] Mathieu-Castellani, G. (1984). Intertextualité et allusion : le régime allusif chez Ronsard. *Littérature*, 55. https://doi.org/10.3406/litt.1984.2231
+- [R] الخطيب القزويني، الإيضاح في علوم البلاغة، خاتمة في السرقات الشعرية (المعاني المشتركة، النسخ والانتحال، التضمين، الاقتباس، التلميح، العقد والحل). ابن رشيق، العمدة، باب السرقات.
+- [R] Montaigne, *Essais*, I, 26 (les abeilles) ; La Bruyère, *Les Caractères*, « Des ouvrages de l'esprit », 1 ; Pascal, *Pensées*, fragment « Qu'on ne dise pas que je n'ai rien dit de nouveau ». Voir `microcorpus.md`.
+- [G] Maroc, loi 2-00, art. 14 (citation d'une œuvre licitement publiée, avec source et nom de l'auteur, conforme au bon usage et dans la mesure justifiée par le but). Université de Neuchâtel (2024), guide d'intégrité scientifique. Turnitin, page d'aide sur le score de similarité (source d'éditeur, illustration seulement).
+- [G] Academic Phrasebank, Université de Manchester : ressource anglophone protégée, consultée comme modèle de classement par fonctions, jamais recopiée.

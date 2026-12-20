@@ -4,7 +4,9 @@
 
 **Règle opérationnelle.** Privilégier le mot qui dit le plus exactement ce que l'auteur veut dire, dans le registre et la situation du texte. Hors domaine spécialisé, préférer les mots de la vie courante, les verbes précis et les expressions idiomatiques dont le sens convient. Ne remplacer ni les termes nécessaires, ni une répétition utile, ni une formulation réussie. N'ajouter aucune nuance, cause, émotion, jugement ou expérience non autorisés. Chercher une expression plus riche seulement quand elle restitue une distinction que le texte doit porter.
 
-Répertoire de travail : `references/repertoire-lexical-fr.md`.
+Répertoire de travail : `references/repertoire-lexical-fr.md` (mots) et `references/expressions-naturelles-fr.md` (locutions et formules, par intention, sentiment, situation et registre).
+
+**Langue commune.** Une locution usuelle, une collocation ou un terme établi qui font leur travail ne se remplacent pas pour paraître original : la synonymie forcée abîme le sens (« rapport signal sur bruit » ne devient pas autre chose). Voir `references/langue-partagee-et-reemploi.md`.
 
 ## Incarnation de la pensée
 

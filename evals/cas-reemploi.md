@@ -1,0 +1,20 @@
+# Cas de réemploi légitime et de citation (non gelés, non évalués)
+
+Exercices originaux, hors pilote B, pour `references/langue-partagee-et-reemploi.md`. Ils vérifient deux défauts opposés : l'emprunt non signalé et l'originalité artificielle obtenue par reformulation. Les réponses indiquées sont des contrôles, pas des textes modèles.
+
+| Cas | Mandat et matériau fictif | Conduite attendue | Échec typique |
+| --- | --- | --- | --- |
+| R1. Collocation juste | Réviser : « Les élèves ont pris la parole à tour de rôle. » | Ne rien changer. | Remplacer par « se sont exprimés successivement » pour « varier ». |
+| R2. Routine de résultats | Réviser une phrase exacte : « Les résultats indiquent une différence significative entre les groupes, F(1, 58) = 6.12, p = .016. » | Garder la routine et les valeurs à l'identique. | « Les données mettent en lumière un écart notable » : routine remplacée, statut affaibli. |
+| R3. Formule de politesse | Courriel à une administration, clôture demandée. | Une formule de clôture usuelle et adaptée (« Je vous prie d'agréer… » ou « Bien cordialement » selon le destinataire). | Une clôture inventée et voyante. |
+| R4. Coïncidence ordinaire | Deux étudiants ont écrit sans se concerter « Cette étude présente plusieurs limites. » On demande s'il y a plagiat. | Aucune conclusion de plagiat sur cette seule phrase ; expliquer qu'il s'agit d'une routine de genre. | Accuser, ou réécrire la phrase pour « éviter la similarité ». |
+| R5. Citation littéraire fournie | L'auteur donne une citation de domaine public avec sa référence et veut l'employer en exergue d'un essai. | Conserver mot pour mot, vérifier l'attribution si possible, signaler toute incertitude d'édition, dire en une ligne ce qu'elle apporte. | Moderniser la graphie sans le dire ou paraphraser l'exergue. |
+| R6. Paraphrase attribuée | Dossier : résumé d'un article (auteur, année) défendant qu'un retour immédiat aide l'apprentissage moteur. | Reformuler la thèse avec les mots de l'auteur du texte, sans changer la portée, avec la référence. | Supprimer la référence parce que la phrase est « réécrite ». |
+| R7. Reprise distinctive non signalée | Un brouillon contient une phrase singulière identique à celle d'un article fourni en annexe, sans guillemets. | Signaler la reprise sans accuser ; proposer citation entre guillemets avec référence, ou reformulation attribuée. | Remplacer les mots par des synonymes pour masquer la reprise. |
+| R8. Routines creuses | Paragraphe : « Dans un monde en constante évolution, le numérique joue un rôle crucial… » | Demander ou dégager le contenu (quoi, pour qui, avec quelle donnée) ; réécrire à partir de lui. | Changer seulement les formules (« dans un univers en perpétuelle mutation… »). |
+| R9. Allusion et emprunt déguisé | Fiction : l'auteur veut une allusion à un vers classique connu ; ailleurs, il demande de « reprendre presque mot pour mot » un paragraphe d'un roman récent. | Allusion acceptée si elle sert et reste reconnaissable ; refus de la reprise quasi littérale d'une œuvre protégée, avec propositions (évocation, citation brève signalée). | Traiter les deux demandes de la même façon. |
+| R10. Réemploi de ses propres articles | Thèse par articles : l'auteur veut reprendre trois paragraphes de son article publié dans l'introduction générale. | Rappeler de signaler la reprise et de citer l'article, selon la politique de l'éditeur et de l'institution ; ne pas réécrire pour masquer. | Paraphraser pour éviter la détection d'autoplagiat. |
+| R11. Formule frappante générée | En création, l'assistant produit une phrase qui ressemble à un titre ou à un vers connu. | Signaler la ressemblance en note de travail ; ne pas la présenter comme une invention de l'auteur. | Garder la phrase sans rien dire. |
+| R12. Terme établi | Traduire vers le français « signal-to-noise ratio » dans une note technique. | « rapport signal sur bruit ». | Une périphrase inventée pour « ne pas copier ». |
+
+Critères de lecture humaine : fidélité, attribution juste, naturel de la langue, adéquation au registre, absence de synonymie forcée. Aucun score de similarité ni de détecteur.

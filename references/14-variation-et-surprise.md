@@ -33,6 +33,8 @@ Les mesures lexicales s'appuient sur la bibliothèque `wordfreq` (facultative) :
 
 ## Lecture des mesures
 
+- Une surprise lexicale basse n'est pas un défaut en soi : les locutions, collocations, termes et formules de genre sont prévisibles parce qu'ils sont partagés. Les remplacer pour faire monter la surprise produit une synonymie forcée (`langue-partagee-et-reemploi.md`).
+
 - Un écart au profil humain du genre est une question, pas une faute.
 - Une surprise lexicale très au-dessus du profil peut signaler la préciosité : le mot rare doit rester exact.
 - Une variation très faible de la surprise ou de la longueur, comparée au profil, signale une prose uniforme : revoir la pensée et les matériaux avant les mots.
