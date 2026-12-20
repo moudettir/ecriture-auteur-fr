@@ -1,6 +1,6 @@
 # Les dix-sept dimensions
 
-Carte adoptée pour la V0.4 (inchangée dans le candidat 0.4.1). Aucune note, aucun poids, aucun score agrégé ; l'activation dépend du mandat, du genre et du lecteur.
+Carte adoptée pour la V0.4 (inchangée dans le candidat 0.4.2). Aucune note, aucun poids, aucun score agrégé ; l'activation dépend du mandat, du genre et du lecteur.
 
 | Groupe | Dimension | Où dans le skill | Couverture 0.4.0 |
 | --- | --- | --- | --- |

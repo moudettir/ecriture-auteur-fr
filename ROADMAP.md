@@ -8,6 +8,10 @@ Noyau en douze règles ; démarche récursive et modes de travail ; dix fiches o
 
 Protocole autonome, droits et provenance, installation, route courte, contre-exemples stylistiques et diversification.
 
+## Enrichissement du candidat 0.4.2
+
+Langue partagée, citation et réemploi ; répertoire d'expressions et nuances affectives, cas d'essai hors pilote B. La qualité d'un texte se juge selon son genre et son propos, non d'après l'imprévisibilité ou la nouveauté des phrases.
+
 ## Prochaines étapes
 
 1. **Usage réel.** Employer le skill sur des textes variés, consigner ce qui réussit et ce qui échoue, corriger par petites versions.

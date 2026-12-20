@@ -26,6 +26,6 @@
 
 **Contre-exemple.** Retirer une antithèse de Pascal ou une anaphore de Hugo parce que « les modèles en abusent ».
 
-**Test humain.** Le lecteur indique les passages qu'il retient ; vérifier que ce sont ceux où la figure travaille. **Limites :** jugement de goût en partie. **Citation, allusion, réemploi.** L'allusion et l'exergue comptent sur une mémoire partagée ; la tradition arabe distingue de même التضمين, الاقتباس et التلميح, légitimes, du نسخ blâmé. Une allusion se vérifie et se choisit pour ce qu'elle ajoute ; elle ne sert pas à reprendre en douce un texte protégé (`references/langue-partagee-et-reemploi.md`).
+**Test humain.** Le lecteur indique les passages qu'il retient ; vérifier que ce sont ceux où la figure travaille. **Limites :** jugement de goût en partie. **Citation, allusion, réemploi.** L'allusion et l'exergue comptent sur une mémoire partagée ; la tradition arabe distingue de même التضمين, الاقتباس et التلميح, décrits selon leurs conditions propres, du نسخ blâmé. Une allusion se vérifie et se choisit pour ce qu'elle ajoute ; elle ne sert pas à reprendre en douce un texte protégé (`references/langue-partagee-et-reemploi.md`).
 
 **Croisements :** D03, D09, D17. Voir aussi `references/08-figures-et-fonctions.md`.

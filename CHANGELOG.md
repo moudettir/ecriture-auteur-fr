@@ -1,12 +1,12 @@
 # Journal des versions
 
-## 0.4.2 (candidat, au-dessus de 0.4.1)
+## 0.4.2 (candidat consolidé)
 
 - Principe transversal `references/langue-partagee-et-reemploi.md` : langue commune, routines de genre, convergence, citation, allusion, paraphrase attribuée, réemploi de ses propres textes ; asymétrie propre à un assistant (mémorisation) ; traditions française (Montaigne, La Bruyère, Pascal, Genette) et arabe (السرقات الشعرية, التضمين, الاقتباس, التلميح).
 - Répertoire `references/expressions-naturelles-fr.md` : locutions et formules par intentions, sentiments, situations et registres, avec conditions d'abstention.
 - Renvois dans `SKILL.md` (règle 8, étape Langue), `13-integrite.md`, D06, D10, D11, `14-variation-et-surprise.md`, `repertoire-lexical-fr.md`.
-- `evals/cas-reemploi.md` : douze cas hors pilote B. Sources et microcorpus complétés.
-- Aucune dimension ajoutée ; scripts et pilote B inchangés ; aucune évaluation menée.
+- `evals/cas-reemploi.md` : dix-sept cas hors pilote B, non évalués. Sources et microcorpus complétés : Pascal 696/22/575, Montaigne Musart 1847, La Bruyère 1880 ; édition imprimée d'al-Qazwini encore à établir. Nuances sur les citations, la mémorisation, les expressions émotionnelles et registres.
+- Documentation de version et parcours de consultation harmonisés. Aucune dimension ajoutée ; scripts et pilote B inchangés ; aucune évaluation menée.
 
 ## 0.4.1 (candidat)
 
