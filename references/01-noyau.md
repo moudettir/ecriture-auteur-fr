@@ -1,4 +1,4 @@
-# 01. Noyau détaillé (V0.4)
+# 01. Noyau détaillé (V0.5)
 
 Ce fichier développe les principes de `SKILL.md`. Il dit ce qu'il faut faire et pourquoi. Le skill produit des textes en français ; il peut s'appuyer sur d'autres langues et littératures comme sources, jamais comme langue de sortie à valider.
 
@@ -6,7 +6,7 @@ Ce fichier développe les principes de `SKILL.md`. Il dit ce qu'il faut faire et
 
 1. **Mandat et invariants.** Avant d'écrire, établir ce que le texte doit faire, pour qui, dans quelle situation, et ce qui est verrouillé : faits, chiffres, citations, contraintes. Rien de verrouillé ne change.
 2. **Penser avant de formuler.** Selon le genre et le mandat, se poser les questions utiles : quel est le problème, en une phrase ? Qu'est-ce qui n'est pas évident ? Quelle est l'objection la plus forte d'un lecteur compétent ? Que coûte chaque affirmation en preuves, et le dossier les contient-il ? Une description juste peut être toute la pensée d'un texte ; une objection peut être hors mandat. Un connecteur logique correspond à une relation réelle. Si le dossier se contredit, le signaler au lieu de combler.
-3. **Mouvements.** Repérer les fils du texte (idées, voix, affects) et laisser coexister ce qui coexiste. Une transition vient de la matière, pas d'une formule. Un texte à un seul fil peut être le bon.
+3. **Mouvements.** Repérer les fils du texte (idées, voix, affects) et laisser coexister ce qui coexiste. Une transition vient de la matière, pas d'une formule. Vérifier les reprises et les relations au niveau utile, sans exiger un connecteur par phrase, un ordre linéaire ou un retour explicite de chaque fil. Un texte à un seul fil peut être le bon. Voir `cohesion-progression-fr.md`.
 4. **Affect.** Ne jamais inventer l'état intérieur réel de l'auteur ni d'une personne réelle ; une émotion attestée par l'auteur ou par la source peut être restituée fidèlement. Dans le récit et l'essai, l'affect peut se donner à percevoir par la situation, un objet, un geste, le rythme ou le silence ; le nommer est parfois le plus juste. Un ton égal est juste quand l'objet l'exige. En écriture scientifique, l'engagement vient de la question et des enjeux.
 5. **Voix.** Savoir à chaque phrase qui parle, par les yeux de qui l'on perçoit et qui garantit ce qui est affirmé, avec quelle certitude. Ne jamais renforcer une modalité pour la fluidité.
 6. **Implicite et moment.** Distinguer ce qui est affirmé, présupposé et laissé entendre. Placer chaque information là où elle sert le lecteur : tôt quand le genre l'exige, plus tard quand la révélation fait sens. Une donnée ou une limite nécessaire à la vérification n'est jamais laissée implicite.

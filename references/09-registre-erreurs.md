@@ -16,6 +16,8 @@ Ce sont les erreurs qu'un encadrant humain corrige sur un texte d'étudiant. Cat
 | Mot imprécis ou familier | verbe vague ou image approximative remplacé par le terme exact |
 | Généralisation excessive | « tous », « toujours », « l'École en général » ramenés à ce que le texte établit |
 | Redondance | qualificatifs qui répètent ce que la phrase dit déjà |
+| Référent | pronom dont plusieurs antécédents restent plausibles ; repère de temps incertain hors effet voulu |
+| Progression | relation nécessaire à la compréhension du lecteur laissée indéterminée, hors implicite choisi |
 
 ## Famille B : erreurs d'assistance
 
@@ -28,6 +30,8 @@ Ce sont les erreurs qu'un assistant introduit dans un texte fluide, et qui écha
 | Mesure | une variable confondue avec une autre proche ; un pourcentage de points lu comme relatif ; une taille d'effet sans son test | comparer chaque nombre et son unité avec la source |
 | Références | référence inventée, mal attribuée, ou réintroduite après avoir été écartée | vérifier chaque référence ajoutée ; tenir une liste des références exclues |
 | Provenance | une procédure attribuée à une publication qui ne la décrit pas | vérifier que la source citée contient bien ce qu'on lui prête |
+| Relation ajoutée | une juxtaposition convertie en causalité, une concession changée en consensus | confronter le lien, pas seulement les mots, au dossier |
+| Chaîne déformée | terme stable remplacé par un autre concept, attribution déplacée | vérifier l'identité des référents et la portée des citations |
 | Ton | prudence ostentatoire, autoévaluation, négation défensive (« ce travail ne prétend pas… ») | supprimer ce qui répond à une objection que personne n'a faite |
 
 ## Registre personnel

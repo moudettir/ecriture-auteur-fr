@@ -1,5 +1,12 @@
 # Journal des versions
 
+## 0.5.0 (candidat)
+
+- Nouveau module optionnel `references/cohesion-progression-fr.md` : reprises et référents, progressions thématiques, rapports logiques, plan inversé, explicitation adaptée au lecteur, continuité à plusieurs échelles et liberté de construction selon le genre. Exemples originaux à faits constants.
+- D03 et D04 approfondies, routage à la demande, précisions scientifiques sur les liens causaux et les comparaisons ; registre d'erreurs complété. Aucune dimension ni règle du noyau ajoutée.
+- `evals/cas-cohesion.md` : quatorze cas fictifs non exécutés, distincts du pilote B. Fondements théoriques et empiriques documentés, efficacité du module non démontrée.
+- Scripts et tests de la base 0.3.2, ainsi que l'intégralité du pilote B, inchangés.
+
 ## 0.4.2 (candidat consolidé)
 
 - Principe transversal `references/langue-partagee-et-reemploi.md` : langue commune, routines de genre, convergence, citation, allusion, paraphrase attribuée, réemploi de ses propres textes ; asymétrie propre à un assistant (mémorisation) ; traditions française (Montaigne, La Bruyère, Pascal, Genette) et arabe (السرقات الشعرية, التضمين, الاقتباس, التلميح).
