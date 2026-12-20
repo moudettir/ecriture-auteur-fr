@@ -45,6 +45,7 @@ Le dépôt contient des jeux de règles illustratifs pour institutions fictives.
 - **Une convention n'est pas une vérité.** « Pas de phrase ouverte par un nombre » est une règle de certains laboratoires, pas une erreur universelle. Elle ne vaut que pour le genre et l'institution déclarés.
 - **Les normes de reporting priment.** Pour les exigences statistiques, consulter la norme du plan d'étude (CONSORT, PRISMA, STROBE, etc., réseau EQUATOR) et la revue visée. Une règle « F avec η²p » ne s'applique pas mécaniquement à toutes les analyses ; ne jamais inventer une valeur manquante : signaler son absence.
 - **Les préférences lexicales d'un lecteur institutionnel** (un mot qu'un encadrant attend, un mot qu'il refuse) se déclarent pour un genre précis, jamais comme fréquence imposée ailleurs.
+- **Désignation des personnes.** Une revue, une institution ou un auteur peut déclarer ses usages (féminisation, termes collectifs, doublets, ponctuation) dans le mandat ou un document de conventions. Les vérifications linguistiques de fond restent manuelles ; ne pas inventer un type JSON que le script ne prend pas en charge. Voir `../references/lisibilite-humour-adresse.md`.
 - **Ordre de préséance** : intégrité, puis mandat, puis conventions obligatoires (revue, institution), puis couche auteur, puis usages du genre. Un conflit entre deux couches se signale ; il ne se tranche pas en silence.
 
 ## Commandes

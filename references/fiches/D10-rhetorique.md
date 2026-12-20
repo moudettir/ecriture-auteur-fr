@@ -4,6 +4,8 @@
 
 **Statut de preuve.** Tradition rhétorique et stylistique. Certaines figures (antithèse, série de trois) sont plus fréquentes dans les textes générés selon des descriptions publiques ; aucune étude ne montre qu'une figure est mauvaise en soi.
 
+Pour le traitement de l'ironie, de l'humour et des implicites dans l'adresse, voir `../lisibilite-humour-adresse.md`.
+
 **Règles.**
 1. La fonction en contexte compte, pas la figure.
 2. En cas de doute, préserver : ne pas savoir nommer la fonction d'une figure ne prouve pas qu'elle soit inutile. En création, ne pas l'ajouter sans raison.

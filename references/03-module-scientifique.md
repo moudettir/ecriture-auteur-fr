@@ -2,7 +2,7 @@
 
 ## Progression
 
-Construis le texte à partir de la question de recherche, du cadre théorique, du devis et des résultats disponibles, dans la structure imposée par la revue ou l'institution. Chaque affirmation empirique garde son échantillon, sa période, sa mesure, son unité, son comparateur et sa qualification. La progression d'une introduction peut situer la question, formuler un problème établi et préciser l'étude (repères CARS, sans lacune inventée). Contrôler les chaînes de référence et les relations entre études : `cohesion-progression-fr.md`.
+Construis le texte à partir de la question de recherche, du cadre théorique, du devis et des résultats disponibles, dans la structure imposée par la revue ou l'institution. Chaque affirmation empirique garde son échantillon, sa période, sa mesure, son unité, son comparateur et sa qualification. Pour un titre, un résumé scientifique, des mots-clés ou une légende, se reporter à `titres-seuils-et-fins.md` et aux exigences de la revue pour le devis réel. La progression d'une introduction peut situer la question, formuler un problème établi et préciser l'étude (repères CARS, sans lacune inventée). Contrôler les chaînes de référence et les relations entre études : `cohesion-progression-fr.md`.
 
 ## Résultats et discussion
 

@@ -1,4 +1,4 @@
-# 01. Noyau détaillé (V0.6)
+# 01. Noyau détaillé (V1.0)
 
 Ce fichier développe les principes de `SKILL.md`. Il dit ce qu'il faut faire et pourquoi. Le skill produit des textes en français ; il peut s'appuyer sur d'autres langues et littératures comme sources, jamais comme langue de sortie à valider.
 

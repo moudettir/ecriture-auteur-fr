@@ -34,6 +34,8 @@ Ce sont les erreurs qu'un assistant introduit dans un texte fluide, et qui écha
 | Chaîne déformée | terme stable remplacé par un autre concept, attribution déplacée | vérifier l'identité des référents et la portée des citations |
 | Condensation trompeuse | condition, négation ou contre-résultat décisif omis | comparer dans les deux sens, source vers texte et texte vers source, selon le mandat |
 | Fusion de sources | deux documents du même échantillon comptés comme deux études indépendantes ; citation d'un résumé présentée comme lecture intégrale | vérifier provenance, périmètre et pièces effectivement lues |
+| Promesse non tenue | titre qui annonce une causalité, une nouveauté ou une conclusion non établie | comparer titre, résumé, corps et fin du texte |
+| Incohérence de restitution | le graphique, le résumé et le corps donnent des valeurs différentes | vérifier les valeurs et unités ; signaler le conflit de sources |
 | Ton | prudence ostentatoire, autoévaluation, négation défensive (« ce travail ne prétend pas… ») | supprimer ce qui répond à une objection que personne n'a faite |
 
 ## Registre personnel
